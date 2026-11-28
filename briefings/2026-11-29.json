@@ -1,0 +1,89 @@
+{
+ "date": "2026-11-29",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-11-28T21:55:20.069Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "‘Heartbroken’: Macy’s 100th Thanksgiving Day parade postponed",
+    "summary": "Macy's 100주년 추수감사절 퍼레이드는 악천후로 인해 토요일로 연기되었습니다. **퍼레이드 연기**는 고객 경험에 영향을 미칠 수 있습니다. **고객 안내 준비**가 필요합니다.",
+    "takeaway": "퍼레이드 연기로 인한 고객 문의 증가에 대비하여, 고객 안내 직원을 추가 배치하고, 연기된 일정에 대한 명확한 정보를 제공할 수 있도록 준비하십시오.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/macys-100th-thanksgiving-day-parade-postponed/875808/"
+   },
+   {
+    "title": "Employers expect new hires to have a ‘willingness to learn’",
+    "summary": "기업들은 신규 채용 시 **학습 의지**를 중요하게 생각합니다. **기존 직원 교육**도 중요하지만, 새로운 분야의 전문성을 가진 인재를 찾는 기업이 많습니다.",
+    "takeaway": "채용 과정에서 지원자의 학습 의지를 평가하는 기준을 명확히 하고, 필요시 새로운 기술 및 지식 습득 능력을 측정할 수 있는 방법을 고려하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
+   },
+   {
+    "title": "Former Uber worker alleges disability bias after termination following work-from-home accommodation",
+    "summary": "이전 Uber 직원은 재택근무 편의 제공 후 해고에 대한 장애 차별을 주장합니다. **해고 사유의 적절성**과 **정책 교육 미흡** 가능성을 확인해야 합니다.",
+    "takeaway": "재택근무 편의 제공 후 해고 사례에 대한 법적 위험을 최소화하기 위해, 해고 사유의 객관성 및 적절성을 면밀히 검토하고, 관련 정책에 대한 직원 교육이 충분히 이루어졌는지 확인하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/former-uber-worker-disability-bias-termination-work-from-home/875617/"
+   }
+  ],
+  "analysis": {
+   "title": "심리적 안전감 — 말해도 괜찮다는 믿음이 팀 학습을 만든다",
+   "theory": "심리적 안전은 팀 구성원들이 **실수를 하거나 의견을 제시해도 비난받지 않을 것**이라는 믿음입니다. 이는 팀 내 학습 행동, 즉 도움 요청, 실수 인정, 피드백 제공을 촉진합니다. **팀 성과 향상**에 중요한 역할을 합니다.",
+   "methodology": "심리적 안전은 주로 설문조사로 측정됩니다. **팀원들의 경험**에 대한 질문을 통해 안전감을 평가합니다. 연구에서는 팀원 간 상호작용 관찰, 인터뷰 등 다양한 방법도 활용합니다.",
+   "trend": "최근 연구는 심리적 안전이 **다양한 팀 환경**에서 어떻게 작동하는지 탐구합니다. 리더십 스타일, 문화적 차이, 원격 근무 환경 등이 중요한 요소로 고려됩니다. **개인의 심리적 안전**과 팀 심리적 안전 간의 관계도 연구되고 있습니다.",
+   "practice": "매장에서는 팀원들이 **자유롭게 질문하고 의견을 교환하는 분위기**를 확인해야 합니다. 실수 발생 시 **비난 대신 학습 기회**를 제공하는지 점검합니다. 팀 회의에서 **다양한 의견이 제시되는지** 관찰합니다.",
+   "source": "Edmondson (1999), Administrative Science Quarterly 44(2)",
+   "url": "https://doi.org/10.2307/2666999"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제61조 (연차 유급휴가의 사용 촉진)",
+   "summary": "사용자가 정해진 시기에 **남은 연차 일수를 서면으로 알리고 사용 시기를 정하도록 촉구**했는데도 근로자가 쓰지 않으면, 사용하지 않은 휴가에 대한 **보상 의무가 없다**. 절차를 지키지 않으면 보상 의무가 남는다.",
+   "store_link": "사용 촉진은 **기한과 서면 통지**가 핵심이다. Compliance 탭의 사용 촉진 대상자 수를 보고, 통지 시기를 놓치지 않게 일정에 넣는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제61조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "‘Heartbroken’: Macy’s 100th Thanksgiving Day parade postponed",
+    "summary": "Macy's 100th Thanksgiving Day parade has been postponed to Saturday due to inclement weather. **The parade postponement** could impact customer experience. **Prepare customer guidance** is needed.",
+    "takeaway": "Anticipate increased customer inquiries due to the parade postponement and ensure client advisors are prepared to provide clear information regarding the rescheduled event.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/macys-100th-thanksgiving-day-parade-postponed/875808/"
+   },
+   {
+    "title": "Employers expect new hires to have a ‘willingness to learn’",
+    "summary": "Employers expect new hires to have a ‘willingness to learn.’ While upskilling existing employees is important, many organizations are looking for employees with expertise in new areas. **Assess candidate learning agility**. **Review upskilling programs**.",
+    "takeaway": "Clarify the criteria for assessing a candidate's willingness to learn during the recruitment process and consider methods for evaluating their ability to acquire new skills and knowledge.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
+   },
+   {
+    "title": "Former Uber worker alleges disability bias after termination following work-from-home accommodation",
+    "summary": "A former Uber worker alleges disability bias after termination following work-from-home accommodation. **Verify termination justification**. **Review policy training**.",
+    "takeaway": "Minimize legal risks associated with terminations following work-from-home accommodations by carefully reviewing the objectivity and appropriateness of the termination reasons and ensuring adequate employee training on relevant policies.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/former-uber-worker-disability-bias-termination-work-from-home/875617/"
+   }
+  ],
+  "analysis": {
+   "title": "Psychological safety — the shared belief that it is safe to speak up",
+   "theory": "Psychological safety is the shared belief that team members can **take interpersonal risks without fear of negative consequences**. It encourages learning behaviors like asking for help, admitting mistakes, and giving feedback. **It’s a key factor in team performance**.",
+   "methodology": "Psychological safety is primarily measured through surveys. **These surveys assess team members’ experiences** regarding feeling safe to speak up. Research also uses observation of team interactions and interviews.",
+   "trend": "Recent research explores how psychological safety operates in **diverse team settings**. Leadership styles, cultural differences, and remote work environments are key considerations. **The link between individual and team psychological safety** is also being investigated.",
+   "practice": "At the store level, check for an environment where team members **feel comfortable asking questions and sharing ideas**. Ensure that mistakes are treated as **learning opportunities, not blame**. Observe **whether diverse opinions are voiced** in team meetings.",
+   "source": "Edmondson (1999), Administrative Science Quarterly 44(2)",
+   "url": "https://doi.org/10.2307/2666999"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제61조 (Encouraging use of annual leave)",
+   "summary": "If the employer **notifies remaining leave in writing and urges the employee to schedule it** at the set times, and the employee still does not use it, the employer **owes no payout** for the unused days. Skip the procedure and the payout duty remains.",
+   "store_link": "The procedure turns on **deadlines and written notice**. Use the count of staff needing a reminder in the Compliance tab and put the notice dates on the calendar.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제61조"
+  }
+ }
+}
