@@ -1,0 +1,89 @@
+{
+ "date": "2026-11-30",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-11-29T21:58:23.579Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "‘Heartbroken’: Macy’s 100th Thanksgiving Day parade postponed",
+    "summary": "메이시 백화점의 100주년 추수감사절 퍼레이드가 악천후로 인해 토요일로 연기되었습니다. **퍼레이드 연기** **토요일 개최** **100주년 기념**",
+    "takeaway": "매장 내 행사 변경 사항을 직원들에게 신속하게 전달하고, 고객 문의에 대비해야 합니다.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/macys-100th-thanksgiving-day-parade-postponed/875808/"
+   },
+   {
+    "title": "Employers expect new hires to have a ‘willingness to learn’",
+    "summary": "기업들은 신규 채용 시 '학습 의지'를 중요하게 생각하며, 기존 직원 교육과 더불어 새로운 분야의 전문성을 가진 인재를 찾고 있습니다. **학습 의지 중요** **기존 직원 교육** **새로운 분야 전문성**",
+    "takeaway": "채용 과정에서 지원자의 학습 의지를 평가하고, 필요한 역량을 갖추고 있는지 확인해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
+   },
+   {
+    "title": "Many companies use AI, but few pair it with culture changes, report says",
+    "summary": "AI 도구 사용과 함께 기업 문화 변화를 병행하는 기업은 시장 성과가 더 우수했습니다. **AI와 문화 변화** **시장 성과** **CHRO 역할**",
+    "takeaway": "AI 도입 시 직원들의 적응을 돕고, 조직 문화에 긍정적인 영향을 미칠 수 있도록 지원해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/"
+   }
+  ],
+  "analysis": {
+   "title": "이직과 성과 — 이직률은 조직 성과를 얼마나 깎는가",
+   "theory": "직원 이직은 기업 성과에 부정적인 영향을 미칠 수 있습니다. **이직률 증가**는 일반적으로 **성과 저하**와 관련이 있습니다. 하지만, 산업, 이직 유형, 성과 측정 방식에 따라 그 영향력은 달라집니다.",
+   "methodology": "연구자들은 다양한 산업과 기업의 데이터를 분석하여 이직률과 성과 간의 관계를 파악합니다. **메타 분석**을 통해 여러 연구 결과를 종합하여 **전반적인 추세**를 확인합니다. 성과 지표는 매출, 수익성, 고객 만족도 등 다양하게 사용됩니다.",
+   "trend": "최근 연구는 이직의 원인과 결과에 대한 더 깊이 있는 분석에 집중하고 있습니다. **개별 이직 사유** (예: 급여, 성장 기회)와 **성과에 미치는 영향**을 구분하는 경향이 있습니다. 또한, 이직을 줄이기 위한 효과적인 전략 개발에 대한 관심이 높아지고 있습니다.",
+   "practice": "매장에서는 **이직률 변화 추이**를 주기적으로 확인해야 합니다. **퇴사자 인터뷰**를 통해 이직 사유를 파악하고 개선점을 찾아야 합니다. **팀 분위기**와 **업무 환경**을 점검하여 직원 만족도를 높이는 노력이 필요합니다.",
+   "source": "Hancock, Allen, Bosco, McDaniel & Pierce (2013), Journal of Management 39(3)",
+   "url": "https://doi.org/10.1177/0149206311424943"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제17조 (근로조건의 명시)",
+   "summary": "근로계약을 맺을 때 **임금, 소정근로시간, 휴일, 연차 유급휴가** 등을 명시해야 한다. 임금의 구성항목·계산방법·지급방법과 근로시간·휴일·연차는 **서면으로 적어 근로자에게 교부**해야 한다.",
+   "store_link": "계약직·파트타임 채용이 잦은 매장일수록 빠뜨리기 쉽다. **입사 첫날 서면 교부 여부**를 온보딩 30일 점검 항목에 넣는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제17조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "‘Heartbroken’: Macy’s 100th Thanksgiving Day parade postponed",
+    "summary": "Macy’s 100th Thanksgiving Day parade has been postponed to Saturday due to inclement weather. **Parade postponement** **Saturday event** **100th iteration**",
+    "takeaway": "Ensure store staff are quickly informed of event changes and prepared for customer inquiries.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/macys-100th-thanksgiving-day-parade-postponed/875808/"
+   },
+   {
+    "title": "Employers expect new hires to have a ‘willingness to learn’",
+    "summary": "Employers expect new hires to have a ‘willingness to learn’ and are also seeking employees with ‘expertise in new areas.’ **Willingness to learn** **Upskilling existing employees** **Expertise in new areas**",
+    "takeaway": "Evaluate candidates' willingness to learn during recruitment and verify they possess the necessary skills.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
+   },
+   {
+    "title": "Many companies use AI, but few pair it with culture changes, report says",
+    "summary": "Companies pairing AI with culture changes are seeing superior market performance. **AI and culture change** **Market performance** **CHRO role**",
+    "takeaway": "When implementing AI, support employee adaptation and ensure a positive impact on organizational culture.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/"
+   }
+  ],
+  "analysis": {
+   "title": "Turnover and performance — how much employee turnover costs firm performance",
+   "theory": "Employee turnover can negatively impact firm performance. **Higher turnover rates** are generally associated with **lower performance**. However, the strength of this relationship varies depending on the industry, type of turnover, and performance measure used.",
+   "methodology": "Researchers analyze data from various industries and companies to understand the relationship between turnover and performance. **Meta-analysis** is used to synthesize findings from multiple studies and identify **overall trends**. Performance metrics include sales, profitability, and customer satisfaction.",
+   "trend": "Recent research focuses on deeper analysis of the causes and consequences of turnover. There’s a trend towards distinguishing **specific reasons for turnover** (e.g., salary, growth opportunities) and their **impact on performance**.  Interest in developing effective strategies to reduce turnover is also increasing.",
+   "practice": "At the store level, regularly monitor **turnover rate trends**. Conduct **exit interviews** to understand reasons for departure and identify areas for improvement. Check **team morale** and **work environment** to improve employee satisfaction.",
+   "source": "Hancock, Allen, Bosco, McDaniel & Pierce (2013), Journal of Management 39(3)",
+   "url": "https://doi.org/10.1177/0149206311424943"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제17조 (Stating working conditions)",
+   "summary": "When making an employment contract, the employer must state **wages, contractual working hours, holidays and annual paid leave**. Wage components, calculation and payment method, plus hours, holidays and leave, must be **given to the employee in writing**.",
+   "store_link": "Stores that often hire fixed-term and part-time staff are most likely to miss this. Add **written terms handed over on day one** to the 30-day onboarding check.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제17조"
+  }
+ }
+}
