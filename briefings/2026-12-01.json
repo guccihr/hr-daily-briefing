@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-01",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-11-30T22:06:18.825Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Edward Jones to pay $23M over alleged salary history queries, gender pay gap",
+    "summary": "에드워드 존스는 과거 급여 이력 질문과 성별 임금 격차에 대한 의혹으로 2300만 달러를 지불합니다. **급여 이력 공개**는 준수 문제일 수 있습니다. **지역별 규정 확인**이 필요합니다.",
+    "takeaway": "급여 정보 공개 관련 정책 및 절차를 검토하여 법적 요구사항을 준수하는지 확인하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/"
+   },
+   {
+    "title": "As shoppers cut spending, they’re holding onto beauty",
+    "summary": "소비자 지출 감소에도 불구하고 뷰티 제품은 보호해야 할 주요 카테고리로 꼽힙니다. **뷰티 부문**은 소비자들이 우선적으로 유지하는 경향이 있습니다. **고객 니즈 변화**에 주목해야 합니다.",
+    "takeaway": "뷰티 제품 판매 데이터를 분석하여 고객의 소비 패턴 변화를 파악하고, 이에 맞는 상품 구성 및 프로모션을 기획하십시오.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/beauty-retail-growth-shoppers-discretionary-spending/875501/"
+   },
+   {
+    "title": "Employers are asking candidates about AI skills. The answers rarely count.",
+    "summary": "채용 과정에서 AI 기술 관련 질문을 하지만, 실제 채용 결정이나 급여에 영향을 미치지 않는 경우가 많습니다. **AI 기술 질문**은 형식적인 경우가 많습니다. **실질적인 역량 평가**에 집중해야 합니다.",
+    "takeaway": "AI 기술 관련 질문 외에, 지원자의 실제 업무 수행 능력과 잠재력을 평가할 수 있는 면접 질문 및 평가 기준을 강화하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/"
+   }
+  ],
+  "analysis": {
+   "title": "감정 노동 — 표면 행위와 내면 행위",
+   "theory": "**감정 노동**은 서비스 직원이 직무상 요구되는 감정 표현 규칙에 맞춰 감정을 조절하는 것을 의미합니다. **표면 연기**는 감정을 억지로 꾸미는 것이고, **진정한 연기**는 실제로 감정을 변화시키는 것입니다. 이러한 방식은 직무 스트레스, 소진, 서비스 품질에 영향을 미칩니다.",
+   "methodology": "연구는 주로 설문조사나 인터뷰를 통해 감정 노동의 유형과 그 영향을 측정합니다. **감정 표현 규칙**에 대한 인식, **표면 연기** 및 **진정한 연기** 사용 빈도, 그리고 직무 만족도, 스트레스 수준 등을 평가합니다.  종종 실제 서비스 상황 관찰도 포함됩니다.",
+   "trend": "최근 연구는 감정 노동이 개인의 **정신 건강**에 미치는 영향과 **조직 문화**의 역할에 더 집중하고 있습니다.  **개인차**와 **사회문화적 요인**이 감정 노동 경험에 미치는 영향도 중요하게 다루어지고 있습니다.  또한, 긍정적인 감정 노동 전략에 대한 관심도 증가하고 있습니다.",
+   "practice": "매장에서는 **고객 응대 시 직원들의 표정**과 **목소리 톤**을 관찰합니다. **직원 간의 협력**과 **긍정적인 소통**을 장려하는 환경을 점검합니다.  **피드백**을 통해 직원들이 감정 노동으로 인한 어려움을 겪고 있는지 확인합니다.",
+   "source": "Grandey (2000), Journal of Occupational Health Psychology 5(1)",
+   "url": "https://doi.org/10.1037/1076-8998.5.1.95"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제26조 (해고의 예고)",
+   "summary": "근로자를 해고하려면 **적어도 30일 전에 예고**해야 한다. 예고하지 않으면 **30일분 이상의 통상임금**을 지급해야 한다. 계속 근로한 기간이 **3개월 미만**인 경우 등은 예외다.",
+   "store_link": "수습 종료 시점의 계약 해지가 대표적인 분쟁 지점이다. Compliance 탭의 **수습 종료 예정자 목록**을 보고 판단과 통지를 미리 준비한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제26조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Edward Jones to pay $23M over alleged salary history queries, gender pay gap",
+    "summary": "Edward Jones will pay $23 million over alleged salary history queries and a gender pay gap. **Pay history disclosures** can be a compliance issue. **Review local regulations** is necessary.",
+    "takeaway": "Review your company’s policies and procedures regarding salary information disclosure to ensure legal compliance.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/"
+   },
+   {
+    "title": "As shoppers cut spending, they’re holding onto beauty",
+    "summary": "Even as shoppers cut spending, beauty remains a top category to protect. **The beauty sector** is prioritized by consumers. **Monitor customer needs changes** is important.",
+    "takeaway": "Analyze beauty product sales data to understand changing customer spending patterns and plan accordingly.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/beauty-retail-growth-shoppers-discretionary-spending/875501/"
+   },
+   {
+    "title": "Employers are asking candidates about AI skills. The answers rarely count.",
+    "summary": "Employers are asking candidates about AI skills, but it rarely influences hiring or pay. **AI skills questions** are often superficial. **Focus on practical skills assessment** is crucial.",
+    "takeaway": "Strengthen interview questions and assessment criteria to focus on candidates' actual job performance and potential, beyond AI skills.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/"
+   }
+  ],
+  "analysis": {
+   "title": "Emotional labor — surface acting and deep acting",
+   "theory": "Emotional labor is when service employees regulate their emotions to meet display rules. **Surface acting** involves faking emotions, while **deep acting** involves genuinely changing how you feel. These approaches have different effects on strain, burnout, and service performance.",
+   "methodology": "Research typically uses surveys or interviews to measure emotional labor types and their impact. It assesses perceptions of **display rules**, frequency of **surface acting** and **deep acting**, and job satisfaction/stress levels.  Observational studies of actual service interactions are also common.",
+   "trend": "Recent research focuses more on the impact of emotional labor on **employee well-being** and the role of **organizational culture**.  The influence of **individual differences** and **sociocultural factors** on emotional labor experiences is also being explored.  There's growing interest in positive emotional labor strategies.",
+   "practice": "At the store level, observe **employee facial expressions** and **tone of voice** during customer interactions. Check for **team collaboration** and positive communication.  Gather **feedback** to identify if employees are struggling with emotional labor.",
+   "source": "Grandey (2000), Journal of Occupational Health Psychology 5(1)",
+   "url": "https://doi.org/10.1037/1076-8998.5.1.95"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제26조 (Advance notice of dismissal)",
+   "summary": "Dismissal requires **at least 30 days' advance notice**. Without it, the employer must pay **at least 30 days of ordinary wages**. Exceptions include employees with **less than three months** of continuous service.",
+   "store_link": "Ending a contract at the close of probation is a classic dispute point. Use the **probation-ending list** in the Compliance tab to prepare the decision and notice in advance.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제26조"
+  }
+ }
+}
