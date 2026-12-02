@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-03",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-02T22:58:27.991Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Switching organizations for better pay may no longer work. That’s an opportunity for employers.",
+    "summary": "직장 내 이동을 통한 연봉 인상액이 외부 이직보다 5배 높았습니다. **내부 이동 기회**를 통해 직원들의 성장을 지원하는 것이 중요합니다. **연봉 인상률 비교**를 통해 내부 이동의 가치를 강조할 수 있습니다.",
+    "takeaway": "직원들의 내부 이동 기회를 적극적으로 홍보하고, 내부 이동 시 연봉 인상률을 외부 이직과 비교하여 직원들의 동기 부여를 강화해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/"
+   },
+   {
+    "title": "NRF sticks to holiday forecast even after record Black Friday",
+    "summary": "블랙 프라이데이 쇼핑객이 예상보다 많았습니다. **220만 명**이 쇼핑에 참여했습니다. **고객 트렌드 변화**에 대한 지속적인 관찰이 필요합니다.",
+    "takeaway": "블랙 프라이데이와 같은 기간 동안의 고객 트렌드를 면밀히 분석하여, 고객 경험 개선 및 인력 배치 전략에 반영해야 합니다.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/"
+   },
+   {
+    "title": "Former Trader Joe’s worker alleges sexual orientation bias after firing for kissing co-worker",
+    "summary": "전 직원이 동성애자 차별로 고소했습니다. **차별 없는 근무 환경**을 조성해야 합니다. **공정성 문제**에 대한 주의가 필요합니다.",
+    "takeaway": "직원 간의 관계 및 차별 관련 민원 발생 시, 즉시 조사하고 적절한 조치를 취하여 공정하고 포용적인 근무 환경을 유지해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/"
+   }
+  ],
+  "analysis": {
+   "title": "직무 요구–자원 모형(JD-R) — 번아웃과 몰입을 한 틀로 보기",
+   "theory": "**직무 요구-자원(JD-R) 모델**은 직무의 특성을 요구(스트레스, 감정 노동)와 자원(자율성, 지원)으로 나누어 설명합니다. 요구는 소진을, 자원은 몰입을 유발하며, 자원은 높은 요구에 대한 완충 역할을 합니다. **소진과 몰입의 관계**를 이해하는 데 도움이 됩니다.",
+   "methodology": "JD-R 모델은 주로 설문 조사를 통해 측정합니다. **직무 요구와 자원에 대한 질문**을 통해 개인의 인식을 파악하고, 소진 및 몰입 정도를 측정합니다. 연구에서는 다양한 직무 환경에서 요구와 자원의 영향력을 분석합니다.",
+   "trend": "최근 연구는 **개인의 특성**과 JD-R 모델의 관계를 탐구합니다. 또한, **문화적 차이**가 요구와 자원에 대한 인식에 미치는 영향에 대한 연구도 진행되고 있습니다. 조직의 변화 관리와 직무 설계에 대한 응용 연구도 증가하고 있습니다.",
+   "practice": "매장에서는 **직원들의 업무량**과 **지원 체계**를 확인해야 합니다. **피드백 제공**과 **성장 기회**를 점검하여 직원들의 몰입을 높일 수 있습니다. 개인별 평가가 아닌, 팀 전체의 상황을 파악하는 데 집중해야 합니다.",
+   "source": "Bakker & Demerouti (2007), Journal of Managerial Psychology 22(3)",
+   "url": "https://doi.org/10.1108/02683940710733115"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제50조 (근로시간)",
+   "summary": "근로시간은 휴게시간을 빼고 **1주 40시간, 1일 8시간**을 넘을 수 없다. 작업을 위해 사용자의 지휘·감독 아래 있는 **대기시간도 근로시간**으로 본다.",
+   "store_link": "오픈 준비, 마감 정산, 재고 조사로 남는 시간도 근로시간이다. 매장 근무표에 **오픈·마감 준비 시간이 들어가 있는지** 확인한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Switching organizations for better pay may no longer work. That’s an opportunity for employers.",
+    "summary": "Internal job changes resulted in a median salary increase five times higher than switching employers. **Promote internal mobility** as a valuable career path. **Compare salary increases** between internal and external moves.",
+    "takeaway": "Actively promote internal mobility opportunities and highlight the salary benefits compared to external job changes to motivate employees.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/"
+   },
+   {
+    "title": "NRF sticks to holiday forecast even after record Black Friday",
+    "summary": "The number of shoppers during Black Friday exceeded expectations. **220 million people** participated in shopping. **Monitor evolving customer trends** continuously.",
+    "takeaway": "Closely analyze customer trends during peak shopping periods like Black Friday to inform staffing and customer experience improvements.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/"
+   },
+   {
+    "title": "Former Trader Joe’s worker alleges sexual orientation bias after firing for kissing co-worker",
+    "summary": "A former employee filed a lawsuit alleging sexual orientation bias. **Foster a discrimination-free workplace**. **Address fairness concerns** proactively.",
+    "takeaway": "Promptly investigate and address any complaints related to discrimination or unfair treatment to maintain a fair and inclusive work environment.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/"
+   }
+  ],
+  "analysis": {
+   "title": "Job Demands–Resources (JD-R) — one frame for burnout and engagement",
+   "theory": "The **Job Demands–Resources (JD-R) model** divides job characteristics into demands (stress, emotional labor) and resources (autonomy, support). Demands drive exhaustion, resources drive engagement, and resources buffer high demands. **It explains the relationship between burnout and engagement.**",
+   "methodology": "JD-R is typically measured using surveys. **Questionnaires assess perceptions** of job demands and resources, and measure levels of exhaustion and engagement. Research analyzes the impact of demands and resources across different work environments.",
+   "trend": "Recent research explores the relationship between **individual characteristics** and the JD-R model. Studies also examine how **cultural differences** influence perceptions of demands and resources. There’s increasing application in organizational change and job design.",
+   "practice": "At the store level, check **workload levels** and **support systems**. Review **feedback processes** and **growth opportunities** to boost engagement. Focus on the team’s overall situation, not individual employee scoring.",
+   "source": "Bakker & Demerouti (2007), Journal of Managerial Psychology 22(3)",
+   "url": "https://doi.org/10.1108/02683940710733115"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제50조 (Working hours)",
+   "summary": "Working hours, excluding breaks, may not exceed **40 hours a week and 8 hours a day**. **Waiting time** under the employer's direction counts as working hours.",
+   "store_link": "Time spent on opening prep, closing and stock counts is working time. Check that store schedules **include opening and closing prep**.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+  }
+ }
+}
