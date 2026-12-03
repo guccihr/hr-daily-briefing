@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-04",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-03T22:53:04.681Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Caregiving affects half your workforce: What employers need to know",
+    "summary": "**반 직원**이 간병을 필요로 하며, 이는 기업에게 경쟁 우위를 제공할 수 있습니다. 간병 친화적인 직장 환경을 조성하는 것이 직원 복지 이상의 중요한 요소입니다.",
+    "takeaway": "간병 지원 정책의 효과를 점검하고, 직원들의 간병 관련 어려움을 파악하여 지원 방안을 모색해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/"
+   },
+   {
+    "title": "Switching organizations for better pay may no longer work. That’s an opportunity for employers.",
+    "summary": "직장 내 이동이 외부 이직보다 훨씬 더 큰 연봉 인상을 가져다줍니다. **내부 이동**은 평균 3,300달러의 연봉 인상을 제공합니다.",
+    "takeaway": "내부 이동 기회를 확대하고, 직원들의 성장을 지원하여 외부 이직을 방지할 수 있도록 경력 개발 프로그램을 강화해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/"
+   },
+   {
+    "title": "Greenwich retail employee stole at least $20K in high-end merchandise, police say",
+    "summary": "그리니치 소매점 직원이 고가 상품을 최소 20,000달러 이상 훔쳤습니다.",
+    "takeaway": "매장 내 재고 관리 및 보안 시스템을 점검하고, 직원 교육을 강화하여 도난 방지 노력을 강화해야 합니다.",
+    "source": "News-Times",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMElEcWRxcEJZQ3hYdGVoME1FeDdfV2ROWmlfbVE3SEE2ckVYVDYwVkxlQ0lJblpESVdsSnFZbDJpUkJCZTd0ZnlHQ3NCRUktR1JPVHlpa3I0Vm45Q2Y3RkdhODNnTFE5LVFyQWFGbmxNSW9Cb0Rndzk4V2VNTUQ1RlJpdzVYck1XNXZZZDNfMFJTMm5WOWxOMw?oc=5"
+   }
+  ],
+  "analysis": {
+   "title": "직무 배태성(Job Embeddedness) — 사람들은 왜 남는가",
+   "theory": "직무 몰입도는 **직원들이 조직에 머무르는 이유**를 설명하는 이론입니다. 단순히 급여나 복지가 좋아서 머무는 것이 아니라, 직무, 조직, 지역사회와의 연결고리가 강할수록 이직 가능성이 낮아집니다. **개인의 희생이 큰 이직**은 쉽게 결정되지 않습니다.",
+   "methodology": "이론은 설문조사를 통해 측정됩니다. **직무, 조직, 지역사회와의 연결 정도**를 묻는 질문이 포함됩니다. 또한, **이직 시 개인의 손실**에 대한 인식을 평가합니다. 연구는 주로 통계 분석을 통해 이러한 요소들이 이직 의도에 미치는 영향을 파악합니다.",
+   "trend": "최근 연구는 직무 몰입도에 **개인의 가치관**과 **조직 문화**의 영향을 고려합니다. 또한, **원격 근무 환경**에서의 직무 몰입도 유지 방안에 대한 관심이 높아지고 있습니다. 디지털 전환 시대에 직무 몰입도를 높이는 방법도 연구되고 있습니다.",
+   "practice": "매장에서는 **직원들의 직무 만족도**를 정기적으로 확인해야 합니다. **지역사회 활동 참여 기회**를 제공하고, **팀워크 강화** 프로그램을 운영하여 조직과의 연결고리를 높일 수 있습니다. 직원들이 매장과 지역사회에 뿌리내릴 수 있도록 지원해야 합니다.",
+   "source": "Mitchell, Holtom, Lee, Sablynski & Erez (2001), Academy of Management Journal 44(6)",
+   "url": "https://doi.org/10.5465/3069391"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제53조 (연장 근로의 제한)",
+   "summary": "당사자가 합의하면 **1주에 12시간까지** 근로시간을 연장할 수 있다. 기본 40시간에 더해 **1주 최대 52시간**이라는 뜻이다.",
+   "store_link": "세일·런칭 주간에 결원이 겹치면 특정 직원에게 연장 근로가 몰린다. Compliance 탭의 **주 52시간 임박 인원을 주 중반에 확인**하고 지원 인력으로 편성을 조정한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제53조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Caregiving affects half your workforce: What employers need to know",
+    "summary": "**Half of the workforce** is affected by caregiving responsibilities, presenting a competitive advantage for employers. Creating a caregiver-inclusive workplace extends beyond employee perks.",
+    "takeaway": "Review current caregiving support policies and proactively identify any challenges frontline employees face related to caregiving.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/"
+   },
+   {
+    "title": "Switching organizations for better pay may no longer work. That’s an opportunity for employers.",
+    "summary": "Switching organizations for better pay may not yield the same results as internal movement. **Internal mobility** resulted in a median raise of $3,300.",
+    "takeaway": "Explore opportunities to expand internal mobility and strengthen career development programs to encourage employee growth and reduce external attrition.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/"
+   },
+   {
+    "title": "Greenwich retail employee stole at least $20K in high-end merchandise, police say",
+    "summary": "A Greenwich retail employee stole at least $20,000 in high-end merchandise.",
+    "takeaway": "Review inventory management and security protocols in stores, and reinforce employee training to prevent theft.",
+    "source": "News-Times",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMElEcWRxcEJZQ3hYdGVoME1FeDdfV2ROWmlfbVE3SEE2ckVYVDYwVkxlQ0lJblpESVdsSnFZbDJpUkJCZTd0ZnlHQ3NCRUktR1JPVHlpa3I0Vm45Q2Y3RkdhODNnTFE5LVFyQWFGbmxNSW9Cb0Rndzk4V2VNTUQ1RlJpdzVYck1XNXZZZDNfMFJTMm5WOWxOMw?oc=5"
+   }
+  ],
+  "analysis": {
+   "title": "Job Embeddedness — why people stay",
+   "theory": "Job embeddedness explains **why employees stay** with an organization. It suggests that strong links to the job, organization, and community make employees less likely to leave. **The perceived sacrifices** of leaving are a key factor.",
+   "methodology": "The theory is typically measured through surveys. These surveys assess **the strength of connections** to the job, organization, and community. They also evaluate **the perceived losses** an employee would experience by leaving. Research often uses statistical analysis to determine the impact of these factors on turnover intentions.",
+   "trend": "Recent research incorporates **employee values** and **organizational culture** into the embeddedness model. There’s also increased focus on maintaining embeddedness **in remote work environments**.  Studies are exploring how to foster embeddedness in the digital age.",
+   "practice": "At the store level, regularly check **employee job satisfaction**. Offer opportunities for **community involvement** and implement programs to **strengthen teamwork**. Focus on supporting employees' connection to the store and local community.",
+   "source": "Mitchell, Holtom, Lee, Sablynski & Erez (2001), Academy of Management Journal 44(6)",
+   "url": "https://doi.org/10.5465/3069391"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제53조 (Limit on extended work)",
+   "summary": "With the parties' agreement, working hours may be extended by **up to 12 hours a week** — a **maximum of 52 hours a week** on top of the standard 40.",
+   "store_link": "When vacancies overlap with sale or launch weeks, overtime piles onto a few people. Check **staff near the 52-hour limit mid-week** in the Compliance tab and rebalance with support staff.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제53조"
+  }
+ }
+}
