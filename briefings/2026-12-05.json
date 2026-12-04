@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-05",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-04T21:56:55.403Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Employees are staying at their jobs longer as hiring and quitting slow",
+    "summary": "고용 및 퇴사율이 감소하면서 직원들의 재직 기간이 늘어나고 있습니다. 이는 반드시 직무 만족도를 의미하지는 않습니다.",
+    "takeaway": "직원들의 재직 기간 변화를 관찰하고, 만족도 조사를 통해 실제 업무 경험을 파악해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/"
+   },
+   {
+    "title": "All employees want for the holidays is a bonus — not a party",
+    "summary": "직원들은 회사 행사보다 보너스를 더 원합니다. 많은 직원들이 회사 행사를 의무적인 것으로 생각합니다.",
+    "takeaway": "연말 행사 대신 직원들에게 실질적인 보상을 제공하는 방안을 고려해 보세요.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/"
+   },
+   {
+    "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
+    "summary": "AI와 협업하기 위해 구두 및 서면 이해력, 문제 예측 능력 등 인간적인 기술이 필요합니다.",
+    "takeaway": "직원들이 AI 도구를 효과적으로 활용할 수 있도록 관련 교육 프로그램을 개발하고 지원해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/"
+   }
+  ],
+  "analysis": {
+   "title": "자발적 이직의 전개 모형 — 퇴사는 '충격'에서 시작된다",
+   "theory": "이론은 자발적 이직이 점진적인 불만에서 시작되지 않을 수 있다는 점을 강조합니다. **특정 사건(충격)**이 개인의 직무 재평가 과정을 촉발하며, 이후 다양한 의사 결정 경로를 따릅니다. **이직 결정은 갑작스러울 수 있습니다.**",
+   "methodology": "연구는 주로 사례 연구와 심층 인터뷰를 통해 이직 경험을 탐구합니다. **이직 결정 전 충격 사건**을 파악하고, 개인의 의사 결정 과정을 분석합니다. **정량적 데이터보다는 질적 데이터**에 의존하는 경향이 있습니다.",
+   "trend": "최근 연구는 충격 사건의 종류와 개인의 성격 특성이 이직 결정에 미치는 영향을 더 자세히 분석합니다. **조직 문화와 리더십 스타일**이 충격 사건으로 작용할 수 있다는 점에 대한 관심이 높아지고 있습니다. **이직 경로의 다양성**에 대한 연구도 진행 중입니다.",
+   "practice": "매장에서는 직원들의 **작은 변화**에 주의를 기울여야 합니다. **업무 관련 불만 외**의 개인적인 어려움이나 스트레스 요인을 파악하기 위해 노력해야 합니다. **정기적인 면담**을 통해 직원들의 심리 상태를 확인하고, 필요한 지원을 제공할 수 있습니다.",
+   "source": "Lee & Mitchell (1994), Academy of Management Review 19(1)",
+   "url": "https://doi.org/10.5465/amr.1994.9410122008"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제54조 (휴게)",
+   "summary": "근로시간이 **4시간이면 30분 이상, 8시간이면 1시간 이상**의 휴게시간을 근로시간 도중에 줘야 한다. 휴게시간은 근로자가 **자유롭게 쓸 수 있어야** 한다.",
+   "store_link": "혼자 매장을 지키느라 쉬지 못하면 휴게를 준 것으로 보기 어렵다. 소규모 매장은 **교대 인원이 있어야 휴게가 성립**한다. Compliance 탭의 휴게시간 미준수 건수를 본다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제54조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Employees are staying at their jobs longer as hiring and quitting slow",
+    "summary": "Hiring and quitting rates are slowing, leading to longer employee tenure. This may not necessarily indicate job satisfaction.",
+    "takeaway": "Monitor employee tenure trends and conduct satisfaction surveys to understand actual work experiences.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/"
+   },
+   {
+    "title": "All employees want for the holidays is a bonus — not a party",
+    "summary": "Employees desire bonuses over company-wide events, often viewing them as a chore.",
+    "takeaway": "Consider offering tangible rewards instead of mandatory company events.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/"
+   },
+   {
+    "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
+    "summary": "Human skills like oral and written comprehension, and the ability to anticipate problems are vital for working with AI.",
+    "takeaway": "Develop and support training programs to equip employees with the necessary skills for effective AI utilization.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/"
+   }
+  ],
+  "analysis": {
+   "title": "The unfolding model of voluntary turnover — quitting often starts with a shock",
+   "theory": "The theory emphasizes that voluntary turnover may not stem from gradual dissatisfaction. **A specific event (a shock)** triggers a re-evaluation of the job, followed by various decision paths. **Resignations can be sudden.**",
+   "methodology": "Research primarily uses case studies and in-depth interviews to explore turnover experiences. **Identifying the shock event** preceding the decision and analyzing individual decision-making processes are key. **It relies more on qualitative data** than quantitative data.",
+   "trend": "Recent research delves deeper into the types of shock events and how personality traits influence turnover decisions. **Organizational culture and leadership styles** are increasingly recognized as potential shock events. **Research on the diversity of turnover pathways** is also ongoing.",
+   "practice": "At the store level, observe **subtle changes** in employee behavior.  Look for difficulties or stressors **beyond work-related complaints**. **Regular check-ins** can help gauge employee well-being and offer support.",
+   "source": "Lee & Mitchell (1994), Academy of Management Review 19(1)",
+   "url": "https://doi.org/10.5465/amr.1994.9410122008"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제54조 (Breaks)",
+   "summary": "Employees must get a break of **at least 30 minutes for 4 hours of work and 1 hour for 8 hours**, during working hours. They must be **free to use it as they wish**.",
+   "store_link": "A break spent minding the store alone is hard to count as a break. Small stores need **cover staff for breaks to be real**. Watch the break-violation count in the Compliance tab.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제54조"
+  }
+ }
+}
