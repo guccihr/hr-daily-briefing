@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-06",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-05T21:57:07.538Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Employees are staying at their jobs longer as hiring and quitting slow",
+    "summary": "직원 이직률 감소 추세가 나타나고 있습니다. **이는 직무 만족도와 반드시 연결되지 않을 수 있습니다.** 새로운 보고서에 따르면, 채용 및 퇴사 속도가 둔화되고 있습니다. **장기 근속률 증가**는 긍정적이지만, 직원들의 실제 만족도를 확인해야 합니다.",
+    "takeaway": "매장 내 직원들의 만족도와 몰입도를 정기적으로 평가하여, 장기 근속의 진정한 이유를 파악하고 개선점을 찾아야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/"
+   },
+   {
+    "title": "All employees want for the holidays is a bonus — not a party",
+    "summary": "직원들은 연말 파티보다 보너스를 선호합니다. **사내 행사는 동료 의식을 높이기 위한 목적**을 가지고 있지만, 많은 직원들은 이를 의무적인 것으로 생각합니다. **보너스 지급**은 직원 만족도에 더 큰 영향을 미칠 수 있습니다.",
+    "takeaway": "연말 행사 대신, 직원들의 동기 부여를 위한 실질적인 보상 방안 (예: 성과 기반 보너스)을 고려해 보세요.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/"
+   },
+   {
+    "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
+    "summary": "Destination XL 쇼핑객들이 AI를 활용하여 옷을 찾는 질문을 하고 있습니다. **AI 쇼핑 경험**은 플러스 사이즈 고객에게 새로운 가능성을 제시합니다. **기술 도입**을 통해 고객 만족도를 높일 수 있습니다.",
+    "takeaway": "AI 기반 쇼핑 도구 도입을 검토하여 고객에게 맞춤형 서비스를 제공하고, 직원 교육을 통해 AI 활용 능력을 향상시켜 보세요.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/"
+   }
+  ],
+  "analysis": {
+   "title": "신규 입사자 조직사회화 — 초기 적응이 근속을 좌우한다",
+   "theory": "신규 입사자의 조직 적응은 **정보 탐색**, **역할 명확성**, **사회적 수용**과 관련됩니다. 입사 초기 단계에서 이러한 요소들이 긍정적인 영향을 미쳐 성과, 만족도, 조직 몰입, 이직률에 영향을 줍니다. Bauer 등의 연구는 이러한 적응 과정을 이해하고 지원하는 것이 중요함을 강조합니다.",
+   "methodology": "연구는 **메타 분석**을 통해 다양한 연구 결과를 종합했습니다. 설문 조사와 인터뷰를 통해 신규 입사자의 역할 이해도, 자신감, 동료 수용 정도를 측정합니다. **성과, 만족도, 이직 의도** 등을 측정하여 적응 과정을 평가합니다.",
+   "trend": "최근 연구는 **온라인 플랫폼 활용**을 통한 정보 제공과 **멘토링 프로그램**의 효과를 분석합니다. **다양한 배경**을 가진 신규 입사자의 적응 과정에 대한 관심이 높아지고 있습니다. 개인 맞춤형 온보딩의 중요성이 강조되고 있습니다.",
+   "practice": "매장에서는 신규 직원에게 **업무 지침**이 명확하게 전달되는지 확인합니다. **동료 간의 소통**이 원활하게 이루어지는지, 그리고 신규 직원이 **적절한 정보**를 얻을 수 있는지 점검합니다. 신규 직원이 어려움을 겪는지 주기적으로 확인합니다.",
+   "source": "Bauer, Bodner, Erdogan, Truxillo & Tucker (2007), Journal of Applied Psychology 92(3)",
+   "url": "https://doi.org/10.1037/0021-9010.92.3.707"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제55조 (휴일)",
+   "summary": "사용자는 근로자에게 **1주에 평균 1회 이상의 유급휴일**을 보장해야 한다. 대통령령으로 정하는 **공휴일도 유급으로 보장**하되, 근로자대표와 서면 합의하면 다른 근로일로 대체할 수 있다.",
+   "store_link": "매장은 주말·공휴일이 가장 바쁘다. 공휴일 근무를 다른 날로 바꿨다면 **대체 휴일이 실제로 부여됐는지** 근무표에서 확인한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제55조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Employees are staying at their jobs longer as hiring and quitting slow",
+    "summary": "Employee tenure rates are increasing as hiring and quitting slow. **This may not indicate job satisfaction.** A new report shows a slowdown in hiring and quitting. **Increased tenure** is positive, but actual employee satisfaction needs to be verified.",
+    "takeaway": "Regularly assess employee satisfaction and engagement in stores to understand the true reasons behind increased tenure and identify areas for improvement.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/"
+   },
+   {
+    "title": "All employees want for the holidays is a bonus — not a party",
+    "summary": "Employees prefer bonuses over holiday parties. **Company-wide events are designed to create camaraderie**, but many workers see attendance as a chore. **Bonus payments** can have a greater impact on employee satisfaction.",
+    "takeaway": "Consider tangible reward options (e.g., performance-based bonuses) instead of mandatory holiday events to boost employee motivation.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/"
+   },
+   {
+    "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
+    "summary": "Destination XL shoppers are asking AI where to find clothes that fit. **AI shopping experiences** offer new possibilities for plus-size customers. **Technology adoption** can improve customer satisfaction.",
+    "takeaway": "Consider adopting AI-powered shopping tools to provide personalized service and enhance employee training to leverage AI effectively.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/"
+   }
+  ],
+  "analysis": {
+   "title": "Newcomer adjustment during organizational socialization",
+   "theory": "Newcomer adjustment involves **information seeking**, **role clarity**, and **social acceptance**. These factors during the initial months positively influence performance, satisfaction, commitment, and turnover. Bauer et al.'s research highlights the importance of understanding and supporting this adjustment process.",
+   "methodology": "The research used **meta-analysis** to synthesize findings from multiple studies. Surveys and interviews measure newcomers' understanding of their roles, self-confidence, and acceptance by colleagues. **Performance, satisfaction, and turnover intentions** are assessed to evaluate adjustment.",
+   "trend": "Recent research focuses on the effectiveness of **online platforms** for information delivery and **mentoring programs**. There’s increased interest in the adjustment process of newcomers from **diverse backgrounds**. The importance of personalized onboarding is emphasized.",
+   "practice": "At the store level, verify that **job instructions** are clearly communicated to new hires. Check if **communication** between colleagues is flowing well, and if new hires can access **relevant information**. Regularly observe new hires for signs of difficulty.",
+   "source": "Bauer, Bodner, Erdogan, Truxillo & Tucker (2007), Journal of Applied Psychology 92(3)",
+   "url": "https://doi.org/10.1037/0021-9010.92.3.707"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제55조 (Holidays)",
+   "summary": "Employers must guarantee **at least one paid holiday a week on average**. **Public holidays** set by decree are also paid, and may be swapped for another working day by written agreement with the employee representative.",
+   "store_link": "Weekends and public holidays are a store's busiest days. Where holiday work was swapped, check the schedule to confirm **the substitute day off was actually given**.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제55조"
+  }
+ }
+}
