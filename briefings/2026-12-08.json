@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-08",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-07T22:08:23.503Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Accenture terminates its Americas CEO over relationship with employee",
+    "summary": "액센츄어는 아메리카 CEO를 해고했습니다. **CEO는 직원과의 미공개 개인적인 관계**로 인해 해고되었습니다. 독립적인 검토 결과가 밝혀졌습니다.",
+    "takeaway": "직원 간의 **개인적인 관계 공개 정책**을 재검토하고, 잠재적인 이해 충돌을 방지하기 위한 절차를 강화하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"
+   },
+   {
+    "title": "Why on-the-job training is more in vogue — for some industries",
+    "summary": "일부 산업에서는 **직무 교육이 증가**하고 있습니다. 2018년 이후 직무 교육을 광고하는 채용 공고가 두 배 이상 증가했습니다.",
+    "takeaway": "신규 채용 및 기존 직원 교육 프로그램에 **직무 교육 기회**를 포함하는 것을 고려하여, 인력 개발 전략을 조정하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/"
+   },
+   {
+    "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
+    "summary": "대부분의 기업은 AI 기술을 채용하는 대신 교육을 선택하고 있습니다. **95%의 인사 담당자**는 직원들이 일상적으로 AI를 사용하고 있다고 보고했습니다.",
+    "takeaway": "직원들의 **AI 활용 능력**을 평가하고, 필요한 경우 AI 관련 교육 프로그램을 제공하여 생산성을 향상시키십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/"
+   }
+  ],
+  "analysis": {
+   "title": "좋은 일자리 전략 — 매장 인력에 투자하는 리테일이 이기는 이유",
+   "theory": "**좋은 일자리 전략**은 직원 투자로 비용 절감과 서비스 향상을 동시에 달성할 수 있다는 이론입니다.  기존의 인건비 절감 방식에서 벗어나, 안정적인 근무 일정, 충분한 교육, 적절한 인력 배치에 집중합니다. **단순화된 운영**과 **직무 교차 교육**을 통해 효율성을 높입니다.",
+   "methodology": "연구는 주로 성공적인 '좋은 일자리' 전략을 가진 소매업체와 그렇지 않은 업체를 비교 분석합니다. **비용 구조**, **고객 만족도**, **직원 이직률** 등의 지표를 측정하여 성과를 평가합니다.  데이터는 주로 재무 보고서, 고객 설문 조사, 직원 인터뷰에서 얻습니다.",
+   "trend": "최근 연구는 '좋은 일자리' 전략이 **팬데믹 이후**의 변화된 소비 환경에서 더욱 중요해지고 있음을 강조합니다. **디지털 기술**과의 연계, 즉 직원 교육과 온라인 서비스 통합에 대한 관심이 높아지고 있습니다.  또한, **다양성, 형평성, 포용성(DEI)**과 같은 가치와 연결하여 지속 가능한 성장을 추구하는 방향으로 발전하고 있습니다.",
+   "practice": "매장에서는 **근무 일정의 안정성**을 확인합니다. **직원 교육 프로그램**의 내용과 참여율을 점검합니다. **인력 배치**가 업무량에 적절한지, 고객 응대 시간을 충분히 확보할 수 있는지 확인합니다.",
+   "source": "Zeynep Ton (2012), Harvard Business Review",
+   "url": "https://hbr.org/2012/01/why-good-jobs-are-good-for-retailers"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제60조 (연차 유급휴가)",
+   "summary": "1년간 **80% 이상 출근하면 15일**의 유급휴가를 준다. 근속 1년 미만이면 1개월 개근할 때마다 1일. 3년 이상 근속하면 2년마다 1일씩 늘고 **한도는 25일**이다.",
+   "store_link": "세일·성수기에는 연차가 밀리기 쉽다. Compliance 탭에서 **매장별 연차 사용률**을 분기마다 확인하고 성수기 앞뒤로 사용 계획을 잡는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제60조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Accenture terminates its Americas CEO over relationship with employee",
+    "summary": "Accenture terminated its Americas CEO. **The CEO was terminated due to an undisclosed personal relationship** with an employee. An independent review revealed the issue.",
+    "takeaway": "Review employee relationship disclosure policies and strengthen procedures to prevent potential conflicts of interest.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"
+   },
+   {
+    "title": "Why on-the-job training is more in vogue — for some industries",
+    "summary": "On-the-job training is gaining popularity in some industries. Job descriptions advertising this type of training have **more than doubled since 2018**.",
+    "takeaway": "Consider incorporating **on-the-job training opportunities** into new hire and existing employee development programs, adjusting talent development strategies accordingly.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/"
+   },
+   {
+    "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
+    "summary": "Most companies are choosing to train rather than hire for AI skills. **Approximately 95% of HR professionals** report employees use AI daily.",
+    "takeaway": "Assess employee **AI utilization skills** and provide relevant training programs if needed to improve productivity.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/"
+   }
+  ],
+  "analysis": {
+   "title": "The Good Jobs Strategy — why investing in store staff pays off for retailers",
+   "theory": "The Good Jobs Strategy posits that retailers can achieve both low costs and strong service by investing in employees. It moves away from treating labor solely as a cost to minimize, instead focusing on stable schedules, adequate training, and sufficient staffing. **Operational simplification** and **cross-training** enhance efficiency.",
+   "methodology": "Research typically involves comparing retailers with and without successful Good Jobs Strategies. It measures metrics like **cost structure**, **customer satisfaction**, and **employee turnover**. Data is primarily sourced from financial reports, customer surveys, and employee interviews.",
+   "trend": "Recent research emphasizes the increasing importance of the Good Jobs Strategy in the **post-pandemic** consumer landscape. There's growing interest in integrating it with **digital technologies**, specifically employee training and online service integration. It's also evolving to connect with **Diversity, Equity, and Inclusion (DEI)** values for sustainable growth.",
+   "practice": "At the store level, check **schedule stability**. Review the content and participation rates of **employee training programs**. Verify that **staffing levels** are appropriate for workload and allow sufficient customer service time.",
+   "source": "Zeynep Ton (2012), Harvard Business Review",
+   "url": "https://hbr.org/2012/01/why-good-jobs-are-good-for-retailers"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제60조 (Annual paid leave)",
+   "summary": "An employee who attends **80% or more of the year gets 15 days** of paid leave. Under one year: one day per month of full attendance. After three years, one extra day every two years, **capped at 25 days**.",
+   "store_link": "Leave gets pushed back in peak season. Check **leave usage by store** in the Compliance tab each quarter and plan leave around peak weeks.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제60조"
+  }
+ }
+}
