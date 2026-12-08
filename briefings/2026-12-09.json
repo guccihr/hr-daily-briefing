@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-09",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-08T22:02:04.065Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+    "summary": "**40% of Gen Z 및 밀레니얼 세대는** 연말 선물 구매 스트레스를 피하기 위해 AI 쇼핑을 활용할 의향이 있습니다. 기술을 통해 선물 구매를 대행하도록 하는 것을 선호합니다.",
+    "takeaway": "AI 쇼핑 활용 추세를 파악하고, 고객 서비스에 AI 기반 솔루션 도입을 고려하여 고객 만족도를 높일 수 있는지 검토하십시오.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/"
+   },
+   {
+    "title": "Employees report little support for learning even amid AI pressures",
+    "summary": "조사 결과, **전체 직원 중 16%만이** 관리자의 효과적인 코칭을 받았다고 응답했습니다. 이는 직원 역량 강화 및 성장을 위한 지원 부족을 시사합니다.",
+    "takeaway": "관리자들의 코칭 역량을 강화하기 위한 교육 프로그램을 개발하고, 직원들의 피드백을 수렴하여 개선 방안을 모색하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/"
+   },
+   {
+    "title": "Accenture terminates its Americas CEO over relationship with employee",
+    "summary": "Accenture는 독립적인 검토 결과, 직원과의 **미공개 개인적인 관계**가 확인된 후 Americas CEO를 해고했습니다. 이는 윤리적 행동 및 이해 상충 방지에 대한 중요성을 강조합니다.",
+    "takeaway": "직원 간의 관계, 특히 상급자와 부하 직원 간의 관계에 대한 정책을 재검토하고, 윤리적 행동에 대한 교육을 강화하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"
+   }
+  ],
+  "analysis": {
+   "title": "심리적 안전감 — 말해도 괜찮다는 믿음이 팀 학습을 만든다",
+   "theory": "심리적 안전은 팀 구성원들이 **실수를 하거나 의견을 제시해도 비난받지 않을 것**이라는 믿음입니다. 이는 팀 학습 행동을 촉진하며, 궁극적으로 팀 성과 향상에 기여합니다. **상호 존중과 신뢰**가 핵심입니다.",
+   "methodology": "심리적 안전은 주로 설문조사로 측정됩니다. **팀 구성원들이 솔직하게 이야기하는 환경**에 대해 묻는 질문들을 사용합니다. 연구자들은 팀 성과와 학습 행동과의 연관성을 분석하여 심리적 안전의 효과를 검증합니다.",
+   "trend": "최근 연구는 심리적 안전이 **다양한 팀 구성**과 **변화하는 환경**에서 어떻게 작용하는지 탐구합니다. 리더십 스타일과 조직 문화가 심리적 안전에 미치는 영향에 대한 관심도 높아지고 있습니다. **포용적인 리더십**의 중요성이 강조되고 있습니다.",
+   "practice": "매장에서는 팀원들이 **자유롭게 질문하고 피드백을 주고받는 분위기**를 관찰해야 합니다. **실수에 대한 건설적인 대화**가 이루어지는지 확인하고, 팀원 간의 **존중하는 태도**를 장려해야 합니다. 개인의 성과 평가와는 별개로 팀 분위기를 점검합니다.",
+   "source": "Edmondson (1999), Administrative Science Quarterly 44(2)",
+   "url": "https://doi.org/10.2307/2666999"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제61조 (연차 유급휴가의 사용 촉진)",
+   "summary": "사용자가 정해진 시기에 **남은 연차 일수를 서면으로 알리고 사용 시기를 정하도록 촉구**했는데도 근로자가 쓰지 않으면, 사용하지 않은 휴가에 대한 **보상 의무가 없다**. 절차를 지키지 않으면 보상 의무가 남는다.",
+   "store_link": "사용 촉진은 **기한과 서면 통지**가 핵심이다. Compliance 탭의 사용 촉진 대상자 수를 보고, 통지 시기를 놓치지 않게 일정에 넣는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제61조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+    "summary": "**40% of Gen Z and millennials** are willing to use AI shopping to avoid the stress of holiday gift buying. They prefer to delegate gift purchases to technology.",
+    "takeaway": "Monitor the trend of AI shopping utilization and consider introducing AI-based solutions to customer service to potentially enhance customer satisfaction.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/"
+   },
+   {
+    "title": "Employees report little support for learning even amid AI pressures",
+    "summary": "The survey found that **only 16% of employees** reported receiving effective coaching from their manager. This suggests a lack of support for employee development and growth.",
+    "takeaway": "Develop training programs to enhance managers' coaching skills and seek feedback from employees to identify areas for improvement.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/"
+   },
+   {
+    "title": "Accenture terminates its Americas CEO over relationship with employee",
+    "summary": "Accenture terminated its Americas CEO after an independent review discovered an **undisclosed personal relationship with an employee**. This highlights the importance of ethical conduct and avoiding conflicts of interest.",
+    "takeaway": "Review policies regarding employee relationships, especially between superiors and subordinates, and reinforce training on ethical conduct.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"
+   }
+  ],
+  "analysis": {
+   "title": "Psychological safety — the shared belief that it is safe to speak up",
+   "theory": "Psychological safety is the shared belief that team members can **take interpersonal risks without fear of negative consequences**. It fosters learning behaviors and ultimately improves team performance. **Mutual respect and trust** are essential.",
+   "methodology": "Psychological safety is primarily measured through surveys. Questions assess **whether team members feel comfortable speaking up**. Researchers analyze correlations between psychological safety, learning behaviors, and team performance to validate its impact.",
+   "trend": "Recent research explores how psychological safety functions in **diverse teams** and **dynamic environments**. There’s increased focus on the influence of leadership styles and organizational culture. **Inclusive leadership** is increasingly emphasized.",
+   "practice": "At the store level, observe whether team members **freely ask questions and provide feedback**. Check for **constructive conversations around mistakes** and encourage **respectful interactions** between team members. Focus on team climate, separate from individual performance evaluations.",
+   "source": "Edmondson (1999), Administrative Science Quarterly 44(2)",
+   "url": "https://doi.org/10.2307/2666999"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제61조 (Encouraging use of annual leave)",
+   "summary": "If the employer **notifies remaining leave in writing and urges the employee to schedule it** at the set times, and the employee still does not use it, the employer **owes no payout** for the unused days. Skip the procedure and the payout duty remains.",
+   "store_link": "The procedure turns on **deadlines and written notice**. Use the count of staff needing a reminder in the Compliance tab and put the notice dates on the calendar.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제61조"
+  }
+ }
+}
