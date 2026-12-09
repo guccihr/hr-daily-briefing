@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-10",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-09T22:20:19.620Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
+    "summary": "**Gen Z 직원들의 AI 불만**이 이직으로 이어질 가능성이 높습니다. 경영진의 AI 인식과 현장 직원의 경험 간의 괴리가 소진으로 이어지고 있습니다. **이직 의사**가 높다는 점을 인지해야 합니다.",
+    "takeaway": "Gen Z 직원들의 AI 사용 경험을 파악하고, AI 교육 및 피드백 채널을 마련하여 불만을 해소해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/"
+   },
+   {
+    "title": "Why Glassdoor chose ‘surrender’ as its word of 2026",
+    "summary": "Glassdoor는 2026년의 단어로 **'굴복(surrender)'**을 선정했습니다. 직원들은 직무에 **체념**하고, 압도감과 소진감을 느끼고 있습니다. **직원 참여도**를 높이기 위한 노력이 필요합니다.",
+    "takeaway": "직원들의 참여도와 몰입도를 높이기 위한 프로그램을 검토하고, 업무 환경 개선을 위한 노력을 강화해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/why-glassdoor-chose-surrender-as-its-word-of-2026/876716/"
+   },
+   {
+    "title": "Labcorp settles EEOC findings it denied ADA requests for intermittent leave",
+    "summary": "Labcorp는 ADA 요청에 대한 거부 혐의로 EEOC의 판결에 따라 **81,100달러**를 지급하고, 집단 소송을 위한 기금을 마련해야 합니다. **간헐적 휴가** 관련 정책을 재검토해야 합니다.",
+    "takeaway": "간헐적 휴가 관련 정책을 검토하고, 직원들의 권리 침해 가능성을 최소화해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/labcorp-settles-eeoc-findings-it-denied-ada-requests-for-intermittent-leave/876721/"
+   }
+  ],
+  "analysis": {
+   "title": "이직과 성과 — 이직률은 조직 성과를 얼마나 깎는가",
+   "theory": "**직원 이직률과 기업 성과는 관련이 있습니다.** 이직률이 높을수록 기업의 전반적인 성과가 낮아지는 경향이 있습니다. 하지만, 산업 종류, 이직 유형, 성과 측정 방식에 따라 그 관계의 강도는 달라질 수 있습니다.",
+   "methodology": "**연구는 다양한 데이터를 종합적으로 분석합니다.** 여러 연구에서 발표된 이직률과 기업 성과 간의 관계를 메타 분석이라는 통계적 방법으로 검토합니다. 이를 통해 이직률이 기업 성과에 미치는 일반적인 영향을 파악합니다.",
+   "trend": "**최근 연구는 상황적 요인을 더 깊이 분석합니다.** 산업 특성, 이직 사유, 성과 측정 방식 등 다양한 요인이 이직률과 성과 간의 관계에 미치는 영향을 구체적으로 조사합니다.  이직률의 원인을 파악하고 개선하는 데 초점을 맞추고 있습니다.",
+   "practice": "**이직률 변화를 주시하십시오.** 이직률이 급격하게 증가하거나 감소하는 경우, 그 원인을 파악해야 합니다. **고객 만족도와 같은 성과 지표를 함께 확인하십시오.** 이직률 변화가 성과에 미치는 영향을 파악하고 개선 방안을 모색하십시오.",
+   "source": "Hancock, Allen, Bosco, McDaniel & Pierce (2013), Journal of Management 39(3)",
+   "url": "https://doi.org/10.1177/0149206311424943"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제17조 (근로조건의 명시)",
+   "summary": "근로계약을 맺을 때 **임금, 소정근로시간, 휴일, 연차 유급휴가** 등을 명시해야 한다. 임금의 구성항목·계산방법·지급방법과 근로시간·휴일·연차는 **서면으로 적어 근로자에게 교부**해야 한다.",
+   "store_link": "계약직·파트타임 채용이 잦은 매장일수록 빠뜨리기 쉽다. **입사 첫날 서면 교부 여부**를 온보딩 30일 점검 항목에 넣는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제17조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
+    "summary": "Gen Z frontline workers are **planning to quit due to AI frustrations**. The disconnect between executive perceptions and frontline worker experiences with AI is leading to burnout. **High turnover risk** should be addressed.",
+    "takeaway": "Assess frontline employee experiences with AI and establish feedback channels to address concerns and prevent attrition.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/"
+   },
+   {
+    "title": "Why Glassdoor chose ‘surrender’ as its word of 2026",
+    "summary": "Glassdoor chose **'surrender'** as its word of 2026. Employees are **resigned** to their jobs, feeling overwhelmed and burned out. **Employee engagement** requires attention.",
+    "takeaway": "Review programs to boost employee engagement and explore ways to improve the work environment.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/why-glassdoor-chose-surrender-as-its-word-of-2026/876716/"
+   },
+   {
+    "title": "Labcorp settles EEOC findings it denied ADA requests for intermittent leave",
+    "summary": "Labcorp will pay **$81,100** and establish a fund to settle EEOC findings regarding denial of ADA requests for intermittent leave. **Intermittent leave** policies require review.",
+    "takeaway": "Review intermittent leave policies to ensure compliance and prevent potential legal issues.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/labcorp-settles-eeoc-findings-it-denied-ada-requests-for-intermittent-leave/876721/"
+   }
+  ],
+  "analysis": {
+   "title": "Turnover and performance — how much employee turnover costs firm performance",
+   "theory": "**Employee turnover and firm performance are linked.** Higher turnover rates generally correlate with lower overall firm performance. However, the strength of this relationship varies based on factors like industry, type of turnover, and performance measurement.",
+   "methodology": "**Research uses meta-analysis to combine data.** Multiple studies examining the relationship between turnover and firm performance are statistically analyzed using meta-analysis. This helps determine the general impact of turnover on performance.",
+   "trend": "**Recent research focuses on contextual factors.** Studies now examine how industry characteristics, reasons for turnover, and performance measurement methods influence the relationship between turnover and performance. The focus is on understanding and improving turnover causes.",
+   "practice": "**Monitor turnover rate changes.**  Significant increases or decreases in turnover require investigation. **Review performance indicators like customer satisfaction.** Assess the impact of turnover changes on performance and explore improvement strategies.",
+   "source": "Hancock, Allen, Bosco, McDaniel & Pierce (2013), Journal of Management 39(3)",
+   "url": "https://doi.org/10.1177/0149206311424943"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제17조 (Stating working conditions)",
+   "summary": "When making an employment contract, the employer must state **wages, contractual working hours, holidays and annual paid leave**. Wage components, calculation and payment method, plus hours, holidays and leave, must be **given to the employee in writing**.",
+   "store_link": "Stores that often hire fixed-term and part-time staff are most likely to miss this. Add **written terms handed over on day one** to the 30-day onboarding check.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제17조"
+  }
+ }
+}
