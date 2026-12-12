@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-13",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-12T22:13:28.610Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Week in review: EEO-1 ‘not reasonable’ for Title VII enforcement",
+    "summary": "**직장 내 익명성**에 대한 직원들의 신뢰가 낮다는 조사 결과가 나왔습니다. **응답자의 절반 이상**이 불이익을 우려하여 답변을 완화하거나 생략한다고 밝혔습니다.",
+    "takeaway": "직원 만족도 조사 시 익명성 보장에 대한 우려를 해소하고, 솔직한 피드백을 장려할 수 있는 방안을 검토해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/"
+   },
+   {
+    "title": "Beauty, apparel set to win with last-minute holiday shoppers",
+    "summary": "경제적 압박을 느끼는 소비자들이 **마지막 순간**에 **뷰티 및 의류** 제품을 구매할 가능성이 높습니다. 계절 쇼핑의 마지막 몇 주 동안 이러한 카테고리가 부스팅될 것으로 예상됩니다.",
+    "takeaway": "연말 프로모션 시 뷰티 및 의류 제품에 대한 특별 할인 및 마케팅 전략을 강화하여 고객 수요를 충족해야 합니다.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/"
+   },
+   {
+    "title": "HR should expect capacity to dip as it implements AI, research says",
+    "summary": "AI 구현 시 HR 부서의 업무 처리 능력이 감소할 수 있다는 연구 결과가 나왔습니다. **HR은 시간 투자를 통해** 업무 효율성을 확보해야 합니다.",
+    "takeaway": "AI 도입 계획 시 HR 부서의 업무량 증가를 고려하여 인력 재분배 및 교육 프로그램을 준비해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/"
+   }
+  ],
+  "analysis": {
+   "title": "직무 요구–자원 모형(JD-R) — 번아웃과 몰입을 한 틀로 보기",
+   "theory": "이론은 직무의 특징을 두 가지로 나눕니다. **직무 요구**는 업무량, 감정 노동, 불규칙한 근무 시간 등을 의미합니다. **직무 자원**은 자율성, 지원, 피드백, 성장 기회 등을 의미합니다. 요구는 소진을, 자원은 몰입을 유발하며, 자원은 높은 요구를 완화합니다.",
+   "methodology": "연구에서는 주로 설문 조사를 사용합니다. **직무 요구와 자원에 대한 질문**을 통해 개인의 인식을 측정합니다. 소진, 몰입, 성과 등의 지표와 함께 분석하여 직무 특징의 영향을 파악합니다.",
+   "trend": "최근 연구는 직무 요구와 자원의 **상호작용**에 주목합니다. 개인의 특성(예: 성격, 가치관)이 직무 특징의 영향에 미치는 영향도 연구되고 있습니다. **다양한 문화권에서의 적용**에 대한 연구도 진행 중입니다.",
+   "practice": "매장에서는 **업무량의 적절성**을 확인해야 합니다. **팀원들의 지원 체계**가 잘 갖춰져 있는지 점검하고, **정기적인 피드백**이 제공되는지 확인합니다.  개인의 성장 기회가 충분히 제공되는지 살펴봅니다.",
+   "source": "Bakker & Demerouti (2007), Journal of Managerial Psychology 22(3)",
+   "url": "https://doi.org/10.1108/02683940710733115"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제50조 (근로시간)",
+   "summary": "근로시간은 휴게시간을 빼고 **1주 40시간, 1일 8시간**을 넘을 수 없다. 작업을 위해 사용자의 지휘·감독 아래 있는 **대기시간도 근로시간**으로 본다.",
+   "store_link": "오픈 준비, 마감 정산, 재고 조사로 남는 시간도 근로시간이다. 매장 근무표에 **오픈·마감 준비 시간이 들어가 있는지** 확인한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Week in review: EEO-1 ‘not reasonable’ for Title VII enforcement",
+    "summary": "A recent study revealed that employees **do not trust the anonymity** of workplace surveys. **More than half of respondents** stated they hold back or soften their answers due to fear of identification.",
+    "takeaway": "Review current employee satisfaction survey processes to address concerns about anonymity and encourage honest feedback.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/"
+   },
+   {
+    "title": "Beauty, apparel set to win with last-minute holiday shoppers",
+    "summary": "Consumers feeling economic pressures may boost **beauty and apparel** categories during the **last-minute** holiday shopping rush. A new report predicts these categories will see a boost in the final weeks of seasonal shopping.",
+    "takeaway": "Strengthen promotions and marketing strategies for beauty and apparel during the holiday season to capitalize on anticipated customer demand.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/"
+   },
+   {
+    "title": "HR should expect capacity to dip as it implements AI, research says",
+    "summary": "Research indicates that HR capacity may dip as AI is implemented. HR must **first invest time to make time**.",
+    "takeaway": "When planning AI implementation, consider the increased workload for HR and prepare workforce reallocation and training programs accordingly.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/"
+   }
+  ],
+  "analysis": {
+   "title": "Job Demands–Resources (JD-R) — one frame for burnout and engagement",
+   "theory": "The theory divides job characteristics into two categories. **Job demands** include workload, emotional labor, and irregular schedules. **Job resources** encompass autonomy, support, feedback, and growth opportunities. Demands drive exhaustion, resources drive engagement, and resources buffer high demands.",
+   "methodology": "Research primarily uses surveys. **Questions about job demands and resources** measure individual perceptions. Analysis combines these with indicators of burnout, engagement, and performance to assess the impact of job characteristics.",
+   "trend": "Recent research focuses on the **interaction between demands and resources**. The influence of individual characteristics (e.g., personality, values) on the impact of job characteristics is also being studied. **Cross-cultural applications** are under investigation.",
+   "practice": "At the store level, check **workload appropriateness**. Ensure a well-established **support system for team members** and confirm **regular feedback** is provided. Review if sufficient growth opportunities are available.",
+   "source": "Bakker & Demerouti (2007), Journal of Managerial Psychology 22(3)",
+   "url": "https://doi.org/10.1108/02683940710733115"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제50조 (Working hours)",
+   "summary": "Working hours, excluding breaks, may not exceed **40 hours a week and 8 hours a day**. **Waiting time** under the employer's direction counts as working hours.",
+   "store_link": "Time spent on opening prep, closing and stock counts is working time. Check that store schedules **include opening and closing prep**.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+  }
+ }
+}
