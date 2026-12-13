@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-14",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-13T22:10:16.056Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Week in review: EEO-1 ‘not reasonable’ for Title VII enforcement",
+    "summary": "**직장인들은 AI 도구 사용으로 인해 소진감을 느낀다.** 전방위 직원들의 피로감에 대한 인식을 확인해야 합니다.",
+    "takeaway": "AI 도입 후 직원들의 스트레스 수준을 파악하고, 필요한 지원을 제공해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/"
+   },
+   {
+    "title": "Employees don’t trust the anonymity of workplace surveys",
+    "summary": "**직장 설문조사 익명성에 대한 직원들의 신뢰도가 낮다.** 직원들은 보복에 대한 우려로 솔직한 답변을 꺼리는 경향이 있습니다.",
+    "takeaway": "익명성을 보장하는 설문조사 시스템을 재검토하고, 직원들의 피드백을 장려하는 문화를 조성해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/"
+   },
+   {
+    "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+    "summary": "**TikTok Shop에서 블랙프라이데이 캠페인 기간 동안 10억 달러의 판매액을 기록했습니다.** Sephora, Birkenstock, Stanley 1913 등 새로운 브랜드들이 앱에 참여했습니다.",
+    "takeaway": "TikTok Shop을 통한 판매 기회를 모색하고, 잠재적인 협력 방안을 검토해야 합니다.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/"
+   }
+  ],
+  "analysis": {
+   "title": "직무 배태성(Job Embeddedness) — 사람들은 왜 남는가",
+   "theory": "**직무 몰입도**는 사람들이 왜 조직에 머무는지에 대한 이론입니다. 단순히 급여나 승진이 아닌, 직무, 조직, 지역사회와의 연결고리가 중요합니다. **이러한 연결고리가 강할수록** 이직 가능성이 낮아집니다.",
+   "methodology": "연구에서는 설문조사를 통해 직무 몰입도를 측정합니다. **직무, 조직, 지역사회 연결 정도**를 묻는 질문을 사용합니다. 이직 시 **개인이 감수해야 할 손실**에 대한 질문도 포함됩니다.",
+   "trend": "최근 연구는 직무 몰입도에 개인의 가치관과 **조직 문화 적합성**을 더 고려합니다. **디지털 환경 변화**에 따른 직무 몰입도 변화도 연구되고 있습니다. 팬데믹 이후, **원격 근무**가 직무 몰입도에 미치는 영향에 대한 관심이 높아졌습니다.",
+   "practice": "매장에서는 직원들이 직무, 팀, 지역사회와 **긍정적인 관계**를 맺도록 지원해야 합니다. **팀 활동**을 장려하고, 지역사회 봉사활동 참여를 독려합니다. **직원들의 의견**을 경청하고, 매장 내 소속감을 높이는 노력이 필요합니다.",
+   "source": "Mitchell, Holtom, Lee, Sablynski & Erez (2001), Academy of Management Journal 44(6)",
+   "url": "https://doi.org/10.5465/3069391"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제53조 (연장 근로의 제한)",
+   "summary": "당사자가 합의하면 **1주에 12시간까지** 근로시간을 연장할 수 있다. 기본 40시간에 더해 **1주 최대 52시간**이라는 뜻이다.",
+   "store_link": "세일·런칭 주간에 결원이 겹치면 특정 직원에게 연장 근로가 몰린다. Compliance 탭의 **주 52시간 임박 인원을 주 중반에 확인**하고 지원 인력으로 편성을 조정한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제53조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Week in review: EEO-1 ‘not reasonable’ for Title VII enforcement",
+    "summary": "**Front-line workers report burnout from AI tools.** Assess employee sentiment regarding AI implementation.",
+    "takeaway": "Check in with store managers and client advisors about the impact of AI tools on their teams.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/"
+   },
+   {
+    "title": "Employees don’t trust the anonymity of workplace surveys",
+    "summary": "**Employees distrust the anonymity of workplace surveys.** Ensure survey processes guarantee confidentiality and encourage honest feedback.",
+    "takeaway": "Review current survey practices to build trust and encourage open communication.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/"
+   },
+   {
+    "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+    "summary": "**TikTok Shop drove $1B in sales during Black Friday.** Explore potential opportunities and partnerships with TikTok Shop.",
+    "takeaway": "Discuss with marketing and store teams about leveraging TikTok Shop for brand visibility and sales.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/"
+   }
+  ],
+  "analysis": {
+   "title": "Job Embeddedness — why people stay",
+   "theory": "**Job embeddedness** is a theory explaining why people stay with an organization. It focuses on connections to the job, organization, and community, not just salary or promotions. **Stronger these connections**, the less likely employees are to leave.",
+   "methodology": "Research typically uses surveys to measure job embeddedness. **It assesses the strength of connections** to the job, organization, and community. It also asks about **the sacrifices individuals would face** if they left.",
+   "trend": "Recent research incorporates individual values and **cultural fit with the organization**. Studies explore how **changes in the digital environment** affect job embeddedness. There's increased interest in the impact of **remote work** on job embeddedness post-pandemic.",
+   "practice": "At the store level, support employees in building **positive relationships** with their job, team, and community. Encourage **team activities** and participation in community service. Actively listen to **employee feedback** and foster a sense of belonging.",
+   "source": "Mitchell, Holtom, Lee, Sablynski & Erez (2001), Academy of Management Journal 44(6)",
+   "url": "https://doi.org/10.5465/3069391"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제53조 (Limit on extended work)",
+   "summary": "With the parties' agreement, working hours may be extended by **up to 12 hours a week** — a **maximum of 52 hours a week** on top of the standard 40.",
+   "store_link": "When vacancies overlap with sale or launch weeks, overtime piles onto a few people. Check **staff near the 52-hour limit mid-week** in the Compliance tab and rebalance with support staff.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제53조"
+  }
+ }
+}
