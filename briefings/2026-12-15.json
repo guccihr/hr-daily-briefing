@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-15",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-14T22:07:14.682Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
+    "summary": "법원 판결에 따르면, 대학이 괴롭힘 신고 후 직원을 해고한 것은 차별 소송 패소에 대한 해결책이 되지 못했습니다. **차별 문제 해결**에 대한 추가적인 조치가 필요합니다. **구직자 보호**가 중요합니다.",
+    "takeaway": "직원 괴롭힘 관련 불만 사항에 대한 해결책이 적절했는지, 그리고 추가적인 조치가 필요한지 확인하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/"
+   },
+   {
+    "title": "Holiday spending is up, thanks to lower-income shoppers",
+    "summary": "저소득층 소비자와 Z세대가 연휴 소비를 주도하고 있지만, **평균 거래 규모**는 압박을 받고 있습니다. **소비자 트렌드 변화**에 주목해야 합니다.",
+    "takeaway": "저소득층 및 Z세대의 쇼핑 행동 변화를 파악하고, 평균 거래 규모 감소에 대응할 전략을 검토하십시오.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/"
+   },
+   {
+    "title": "The holiday shopper who never visits your website",
+    "summary": "AI 쇼핑객의 구매 여정을 고려하여, **온라인 쇼핑 경험**을 최적화해야 합니다. **AI 기반 쇼핑**에 대한 준비가 필요합니다.",
+    "takeaway": "AI 쇼핑객을 위한 쇼핑 경험을 개선하고, AI 기반 쇼핑 트렌드에 대한 직원 교육을 고려하십시오.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/spons/the-holiday-shopper-who-never-visits-your-website/877099/"
+   }
+  ],
+  "analysis": {
+   "title": "자발적 이직의 전개 모형 — 퇴사는 '충격'에서 시작된다",
+   "theory": "**자발적 이직은 점진적인 불만에서 시작되지 않을 수 있습니다.**** 이 모델은 갑작스러운 사건, 즉 ‘충격’이 이직 결정을 촉발하는 경우가 많다는 점을 강조합니다. 충격 이후, 직원들은 다양한 의사 결정 경로를 따르며, 새로운 직장을 찾지 않고도 퇴사를 선택할 수 있습니다. **이직은 종종 예상치 못한 사건으로 인해 발생합니다.**",
+   "methodology": "이 모델은 주로 설문 조사와 인터뷰를 통해 연구됩니다. **직원들의 경험을 심층적으로 분석**하여 충격 사건과 이직 결정 간의 연관성을 파악합니다. 연구는 종종 사건 발생 전후의 직원 태도 변화를 비교합니다. **사건의 유형과 이직 경로를 구분**하는 연구도 진행됩니다.",
+   "trend": "최근 연구는 충격 사건의 종류와 개인의 성격 특성이 이직 결정에 미치는 영향을 더 자세히 분석합니다. **다양한 문화적 배경**을 고려한 연구도 증가하고 있습니다. 또한, 조직 내 지원 시스템이 충격 사건의 부정적인 영향을 완화하는 데 도움이 되는지 연구하는 경향이 있습니다. **이직 경로의 다양성**에 대한 관심도 높아지고 있습니다.",
+   "practice": "매장 관리자는 직원들의 **최근 경험에 주의**해야 합니다. 갑작스러운 변화나 사건 이후 직원들의 반응을 관찰하고, **개방적인 소통**을 통해 어려움을 파악해야 합니다. 팀 내 **긍정적인 분위기**를 유지하고, 필요한 경우 지원을 제공하는 것이 중요합니다.",
+   "source": "Lee & Mitchell (1994), Academy of Management Review 19(1)",
+   "url": "https://doi.org/10.5465/amr.1994.9410122008"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제54조 (휴게)",
+   "summary": "근로시간이 **4시간이면 30분 이상, 8시간이면 1시간 이상**의 휴게시간을 근로시간 도중에 줘야 한다. 휴게시간은 근로자가 **자유롭게 쓸 수 있어야** 한다.",
+   "store_link": "혼자 매장을 지키느라 쉬지 못하면 휴게를 준 것으로 보기 어렵다. 소규모 매장은 **교대 인원이 있어야 휴게가 성립**한다. Compliance 탭의 휴게시간 미준수 건수를 본다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제54조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
+    "summary": "A court ruling indicates that firing an employee after harassment complaints did not resolve a discrimination lawsuit. **Further action on bias** is needed. **Protecting job seekers** is key.",
+    "takeaway": "Review employee harassment complaint resolutions to ensure adequate measures are in place.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/"
+   },
+   {
+    "title": "Holiday spending is up, thanks to lower-income shoppers",
+    "summary": "Lower-income shoppers and Gen Z are driving holiday spending, but **average transaction sizes** are under pressure. **Monitor changing consumer trends**.",
+    "takeaway": "Understand shifts in shopping behavior among lower-income shoppers and Gen Z, and address declining average transaction sizes.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/"
+   },
+   {
+    "title": "The holiday shopper who never visits your website",
+    "summary": "Optimize the **online shopping experience** to cater to AI shoppers. **Prepare for AI-driven shopping**.",
+    "takeaway": "Enhance the shopping experience for AI shoppers and consider training staff on AI-driven shopping trends.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/spons/the-holiday-shopper-who-never-visits-your-website/877099/"
+   }
+  ],
+  "analysis": {
+   "title": "The unfolding model of voluntary turnover — quitting often starts with a shock",
+   "theory": "**Voluntary turnover isn't always the result of gradual dissatisfaction.** This model suggests resignations are often triggered by a specific event, a 'shock,' rather than a slow build-up of problems. After this shock, employees follow different decision paths, sometimes leaving without actively seeking alternative jobs. **Quitting can be prompted by unexpected events.**",
+   "methodology": "This model is primarily studied through surveys and interviews. **Researchers analyze employee experiences** to understand the link between shock events and resignation decisions. Studies often compare employee attitudes before and after the event. **Research focuses on distinguishing event types and resignation pathways.**",
+   "trend": "Recent research explores how the type of shock event and individual personality traits influence resignation decisions. **Studies are increasingly considering diverse cultural backgrounds.** There's also a trend toward examining how organizational support systems can mitigate the negative impact of shock events. **The variety of resignation pathways** is receiving increased attention.",
+   "practice": "Store managers should **pay attention to employees' recent experiences.** Observe reactions following sudden changes or events, and **facilitate open communication** to identify difficulties. Maintaining a **positive team atmosphere** and offering support when needed is crucial.",
+   "source": "Lee & Mitchell (1994), Academy of Management Review 19(1)",
+   "url": "https://doi.org/10.5465/amr.1994.9410122008"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제54조 (Breaks)",
+   "summary": "Employees must get a break of **at least 30 minutes for 4 hours of work and 1 hour for 8 hours**, during working hours. They must be **free to use it as they wish**.",
+   "store_link": "A break spent minding the store alone is hard to count as a break. Small stores need **cover staff for breaks to be real**. Watch the break-violation count in the Compliance tab.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제54조"
+  }
+ }
+}
