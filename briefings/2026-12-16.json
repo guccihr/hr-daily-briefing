@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-16",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-15T22:21:12.097Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
+    "summary": "**성별에 따른 기술자 분리**는 과도한 어려움을 초래할 수 있다는 Trane에 대한 소송이 진행될 수 있습니다.",
+    "takeaway": "직원 할당 시 성별 차별이 발생하지 않도록 주의하고, 잠재적인 법적 문제를 예방하기 위해 관련 정책을 검토하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/"
+   },
+   {
+    "title": "The leadership bench crisis may already be here",
+    "summary": "**잦은 구조조정**으로 인해 전통적인 리더십 개발 경로가 무너졌습니다.",
+    "takeaway": "차세대 리더를 발굴하고 육성하기 위한 새로운 전략을 모색하고, 직원들의 성장 기회를 제공하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/"
+   },
+   {
+    "title": "This job market is exhausting for everyone",
+    "summary": "**숨겨진 채용 공고**와 지원자의 부적합성으로 인해 구직자와 채용 담당자 모두 어려움을 겪고 있습니다.",
+    "takeaway": "채용 프로세스의 투명성을 높이고, 지원자의 역량과 적합성을 정확하게 평가하는 방법을 개선하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/"
+   }
+  ],
+  "analysis": {
+   "title": "신규 입사자 조직사회화 — 초기 적응이 근속을 좌우한다",
+   "theory": "새내기 조직 사회화는 **새로운 직원이 조직에 적응하는 과정**을 의미합니다. **역할 명확성, 자기 효능감, 사회적 수용**이 적응에 중요한 영향을 미칩니다. 이러한 요소들은 입사 초기 온보딩 프로그램과 정보 탐색 행동이 성과, 만족도, 조직 몰입, 이직률에 연결됩니다.",
+   "methodology": "연구는 **메타 분석**을 통해 다양한 연구 결과를 종합합니다. **설문 조사**를 통해 역할 명확성, 자기 효능감, 사회적 수용 정도를 측정합니다. **실제 성과, 만족도, 이직률** 데이터도 분석에 활용됩니다.",
+   "trend": "최근 연구는 **개인의 특성(성격, 학습 스타일)**이 적응에 미치는 영향을 주목합니다. **디지털 온보딩**과 같은 새로운 온보딩 방식의 효과를 평가하는 연구도 증가하고 있습니다. **멘토링 프로그램**의 효과에 대한 관심도 지속되고 있습니다.",
+   "practice": "매장에서는 **새로운 직원에게 역할과 책임**을 명확하게 전달하는지 확인합니다. **팀 내 환영 분위기**와 **동료와의 관계 형성**을 지원하는지 점검합니다. **피드백**을 통해 적응 과정에서의 어려움을 파악하고 지원합니다.",
+   "source": "Bauer, Bodner, Erdogan, Truxillo & Tucker (2007), Journal of Applied Psychology 92(3)",
+   "url": "https://doi.org/10.1037/0021-9010.92.3.707"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제55조 (휴일)",
+   "summary": "사용자는 근로자에게 **1주에 평균 1회 이상의 유급휴일**을 보장해야 한다. 대통령령으로 정하는 **공휴일도 유급으로 보장**하되, 근로자대표와 서면 합의하면 다른 근로일로 대체할 수 있다.",
+   "store_link": "매장은 주말·공휴일이 가장 바쁘다. 공휴일 근무를 다른 날로 바꿨다면 **대체 휴일이 실제로 부여됐는지** 근무표에서 확인한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제55조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
+    "summary": "**Segregating technicians by gender** can plausibly create an undue hardship, allowing the lawsuit against Trane to proceed.",
+    "takeaway": "Review employee assignments to ensure gender-based discrimination isn't occurring and proactively address potential legal risks.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/"
+   },
+   {
+    "title": "The leadership bench crisis may already be here",
+    "summary": "**Frequent restructuring** has eroded traditional paths to leadership.",
+    "takeaway": "Explore new strategies for identifying and developing future leaders, and ensure employees have growth opportunities.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/"
+   },
+   {
+    "title": "This job market is exhausting for everyone",
+    "summary": "**Ghost jobs** and recruiter concerns about applicant viability are contributing to job market exhaustion.",
+    "takeaway": "Increase transparency in the hiring process and refine methods for accurately assessing applicant skills and fit.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/"
+   }
+  ],
+  "analysis": {
+   "title": "Newcomer adjustment during organizational socialization",
+   "theory": "Newcomer adjustment during organizational socialization describes **how new employees adapt to an organization**. **Role clarity, self-efficacy, and social acceptance** are key factors in this adjustment. Initial onboarding and information-seeking behaviors link to later performance, satisfaction, commitment, and turnover.",
+   "methodology": "Research utilizes **meta-analysis** to synthesize findings from multiple studies. **Surveys** measure role clarity, self-efficacy, and social acceptance. **Actual performance, satisfaction, and turnover data** are also analyzed.",
+   "trend": "Recent research focuses on **individual characteristics (personality, learning styles)** and their impact on adjustment. Studies evaluating the effectiveness of **digital onboarding** are increasing. There's continued interest in **mentoring program** effectiveness.",
+   "practice": "At the store level, confirm **new employees understand their roles and responsibilities**. Check for **a welcoming team environment** and support for **building relationships with colleagues**. Use **feedback** to identify and address adjustment challenges.",
+   "source": "Bauer, Bodner, Erdogan, Truxillo & Tucker (2007), Journal of Applied Psychology 92(3)",
+   "url": "https://doi.org/10.1037/0021-9010.92.3.707"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제55조 (Holidays)",
+   "summary": "Employers must guarantee **at least one paid holiday a week on average**. **Public holidays** set by decree are also paid, and may be swapped for another working day by written agreement with the employee representative.",
+   "store_link": "Weekends and public holidays are a store's busiest days. Where holiday work was swapped, check the schedule to confirm **the substitute day off was actually given**.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제55조"
+  }
+ }
+}
