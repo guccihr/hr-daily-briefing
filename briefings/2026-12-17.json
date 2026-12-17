@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-17",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-17T01:56:02.419Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Front-line workers say they’re not empowered to help customers",
+    "summary": "직접 고객 응대를 담당하는 직원들이 고객 서비스 목표를 효과적으로 달성할 준비가 되었다고 느끼지 못한다는 조사 결과가 나왔습니다. **고객 서비스 역량 부족**은 기업의 훈련 및 개발 노력에도 불구하고 발생합니다. **고객 응대 권한 부족**이 문제일 수 있습니다.",
+    "takeaway": "매장 내 고객 응대 직원들의 권한 부여 및 서비스 역량 점검을 통해 고객 만족도를 높일 수 있는지 확인하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/"
+   },
+   {
+    "title": "Most people say they want to work at companies that prioritize DEI",
+    "summary": "기업이 다양성 및 포용 노력에 진정성을 보여줄 때 직원들은 이러한 노력이 실질적인 해결책을 제시한다고 생각하는 경향이 있습니다. **DEI 노력의 진정성**은 직원들의 인식에 큰 영향을 미칩니다. **관리자의 역할 중요**합니다.",
+    "takeaway": "다양성 및 포용 관련 활동의 진정성을 점검하고, 관리자들이 이러한 노력을 어떻게 강화하는지 확인하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/"
+   },
+   {
+    "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
+    "summary": "URBN은 기존에 지원을 의사 표시한 구직자를 활용하여 연말 성수기 고용을 유지했습니다. **지원 의사 표시자 활용**은 간과하기 쉬운 채용 풀입니다. **숨겨진 인재 풀**을 발굴해야 합니다.",
+    "takeaway": "이전에 지원했지만 채용되지 않은 구직자 풀을 재검토하여 인력 확보 가능성을 높이십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/"
+   }
+  ],
+  "analysis": {
+   "title": "서비스–수익 사슬 — 직원 만족이 고객 충성과 수익으로 이어지는 경로",
+   "theory": "서비스-이익 연쇄는 **직원 만족**이 고객 만족과 충성도를 높여 궁극적으로 기업의 이익을 증대시킨다는 핵심 개념입니다. 고객 충성도는 **고객에게 제공하는 가치**에 의해 결정되며, 이는 직원들의 만족도와 생산성에 크게 의존합니다. 내부 서비스 품질이 직원들의 만족도를 높이는 중요한 요소입니다.",
+   "methodology": "이론은 주로 설문조사 및 데이터 분석을 통해 검증됩니다. **고객 만족도, 직원 만족도, 내부 서비스 품질**을 측정하는 지표를 활용하여 각 단계 간의 상관관계를 파악합니다. 과거에는 주로 정량적 데이터에 의존했지만, 최근에는 질적 데이터의 중요성도 강조되고 있습니다.",
+   "trend": "최근 연구는 **디지털 기술의 영향**과 **개인화된 서비스**의 중요성을 강조합니다. 직원 경험 개선을 위한 노력이 더욱 중요해지고 있으며, 지속 가능한 성장을 위한 사회적 책임과 윤리적 고려 사항도 통합되고 있습니다.  고객과 직원의 연결고리를 강화하는 방향으로 발전하고 있습니다.",
+   "practice": "매장에서는 **직원들의 업무 환경**과 **지원 시스템**을 점검해야 합니다. 고객 응대 교육 외에도, 직원들이 업무 과정에서 어려움을 겪는 부분을 파악하고 개선하는 노력이 필요합니다.  팀워크 향상 및 소통 채널 개선을 통해 직원 만족도를 높일 수 있습니다.",
+   "source": "Heskett, Jones, Loveman, Sasser & Schlesinger, Harvard Business Review",
+   "url": "https://hbr.org/2008/07/putting-the-service-profit-chain-to-work"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제56조 (연장·야간 및 휴일 근로)",
+   "summary": "연장근로에는 **통상임금의 50% 이상**을 더 줘야 한다. 휴일근로는 **8시간 이내 50%, 8시간 초과분 100%** 가산이고, 밤 10시부터 오전 6시 사이 야간근로에도 50%를 더한다.",
+   "store_link": "세일 기간의 연장 영업과 휴일 근무는 가산 대상이다. **휴일근무 건수가 많은 매장**은 인건비와 피로가 함께 쌓이므로 증원 검토 대상으로 본다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제56조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Front-line workers say they’re not empowered to help customers",
+    "summary": "A study revealed that frontline workers often feel unprepared to effectively meet customer service goals. **Lack of customer service capabilities** arises despite company training and development efforts. **Insufficient empowerment** may be the issue.",
+    "takeaway": "Assess frontline employees' empowerment and service capabilities to ensure customer satisfaction.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/"
+   },
+   {
+    "title": "Most people say they want to work at companies that prioritize DEI",
+    "summary": "Employees are more likely to believe diversity and inclusion initiatives offer practical solutions when managers reinforce corporate efforts. **Authenticity of DEI efforts** significantly impacts employee perception. **Managerial role is crucial**.",
+    "takeaway": "Review the authenticity of diversity and inclusion initiatives and ensure managers are reinforcing them.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/"
+   },
+   {
+    "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
+    "summary": "URBN utilized candidates who previously expressed interest to maintain holiday hiring. **Leveraging those who already applied** is an often-overlooked talent pool. **Hidden talent pools** need to be explored.",
+    "takeaway": "Re-examine the pool of candidates who previously applied but were not hired to increase workforce potential.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/"
+   }
+  ],
+  "analysis": {
+   "title": "The service-profit chain — from employee satisfaction to customer loyalty and profit",
+   "theory": "The service-profit chain posits that **employee satisfaction** drives customer satisfaction and loyalty, ultimately increasing company profits. Customer loyalty stems from the **value delivered to customers**, which heavily relies on employee satisfaction and productivity. **Internal service quality** is crucial for boosting employee satisfaction.",
+   "methodology": "The theory is typically validated through surveys and data analysis. It uses metrics to measure **customer satisfaction, employee satisfaction, and internal service quality** to understand the relationships between each stage. Historically focused on quantitative data, recent research also emphasizes qualitative insights.",
+   "trend": "Recent research highlights the **impact of digital technology** and the importance of **personalized service**. Greater emphasis is placed on improving the employee experience, and incorporating social responsibility and ethical considerations for sustainable growth. It's evolving towards strengthening the connection between customers and employees.",
+   "practice": "At the store level, check **employee work environments** and **support systems**. Beyond customer service training, identify and address challenges employees face in their daily tasks. Improving teamwork and communication channels can enhance employee satisfaction.",
+   "source": "Heskett, Jones, Loveman, Sasser & Schlesinger, Harvard Business Review",
+   "url": "https://hbr.org/2008/07/putting-the-service-profit-chain-to-work"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제56조 (Extended, night and holiday work)",
+   "summary": "Extended work earns **at least 50% extra** on ordinary wages. Holiday work earns **50% extra up to 8 hours and 100% beyond**, and night work between 10 pm and 6 am earns 50% extra.",
+   "store_link": "Extended hours during sales and holiday shifts all carry premiums. Stores with **many holiday shifts** build up both labor cost and fatigue — consider them for extra headcount.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제56조"
+  }
+ }
+}
