@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-18",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-18T00:29:13.872Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+    "summary": "**FMLA leave expansion 가능성**: 배우자가 동일 고용주에서 근무할 경우, 각자 12주간의 FMLA 휴가를 사용할 수 있게 될 예정입니다. **FAIR Leave Act 통과**: 상원을 통과하여 대통령 승인만 남았습니다. **가족 의료 휴가 확대**: 가족 구성원의 건강 문제에 대한 지원 방안을 검토해야 합니다.",
+    "takeaway": "최신 FMLA 규정 변경 사항을 확인하고, 직원들에게 관련 정보를 제공하여 가족 지원 정책을 재검토하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+   },
+   {
+    "title": "Front-line workers say they’re not empowered to help customers",
+    "summary": "**고객 지원 역량 부족**: 최전선 직원들은 고객 지원에 필요한 권한이 부족하다고 느낍니다. **훈련 및 개발 투자**: 5명 중 1명 미만이 고객 서비스 목표 달성을 위한 준비가 되었다고 응답했습니다. **고객 서비스 개선**: 직원들의 고객 응대 역량 강화 방안을 모색해야 합니다.",
+    "takeaway": "최전선 직원들의 고객 응대 경험을 개선하기 위해 추가적인 교육 및 권한 부여 방안을 검토하고, 고객 피드백을 수집하여 문제점을 파악하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/"
+   },
+   {
+    "title": "Is the holiday bonus disappearing?",
+    "summary": "**명절 보너스 감소 우려**: Glassdoor 리뷰에서 명절 보너스 삭감과 기록적인 이익 또는 생산성 향상이 대비되는 경우가 많습니다. **직원 사기 저하**: 직원들의 불만이 고조될 수 있습니다. **보상 정책 검토**: 직원들의 노력에 대한 적절한 보상이 이루어지고 있는지 확인해야 합니다.",
+    "takeaway": "명절 보너스 정책을 재검토하고, 직원들의 노력에 대한 감사를 표현하며, 보상 시스템의 투명성을 높여 사기를 유지하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/"
+   }
+  ],
+  "analysis": {
+   "title": "좋은 일자리 전략 — 매장 인력에 투자하는 리테일이 이기는 이유",
+   "theory": "**좋은 일자리 전략**은 직원 투자로 비용 절감과 서비스 향상을 동시에 달성할 수 있다는 이론입니다. 기존 소매업의 인건비 절감 중심 전략에서 벗어나, 안정적인 근무 일정, 교육, 적정 인력 확보에 투자합니다. **직원 만족도 향상**은 고객 만족도와 직결됩니다.",
+   "methodology": "연구는 성공적인 소매업체의 운영 방식과 직원 관리 방식을 비교 분석합니다. **비용 구조 분석**과 **고객 만족도 조사**를 통해 효과를 측정합니다. 주로 사례 연구와 데이터 분석을 활용합니다.",
+   "trend": "최근 연구는 좋은 일자리 전략이 디지털 전환 시대에도 여전히 유효한지 검토합니다. **자동화와 인력 배치**의 균형을 찾는 방안에 대한 관심이 높아지고 있습니다. 직원 역량 강화를 위한 **지속적인 교육**의 중요성이 강조됩니다.",
+   "practice": "매장에서는 **직원 근무 일정의 안정성**을 확인합니다. **직원 교육 프로그램의 내용과 빈도**를 점검합니다. **고객 응대 시 직원들의 역량**을 관찰합니다.",
+   "source": "Zeynep Ton (2012), Harvard Business Review",
+   "url": "https://hbr.org/2012/01/why-good-jobs-are-good-for-retailers"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제60조 (연차 유급휴가)",
+   "summary": "1년간 **80% 이상 출근하면 15일**의 유급휴가를 준다. 근속 1년 미만이면 1개월 개근할 때마다 1일. 3년 이상 근속하면 2년마다 1일씩 늘고 **한도는 25일**이다.",
+   "store_link": "세일·성수기에는 연차가 밀리기 쉽다. Compliance 탭에서 **매장별 연차 사용률**을 분기마다 확인하고 성수기 앞뒤로 사용 계획을 잡는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제60조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+    "summary": "**Potential FMLA Expansion**: Spouses working for the same employer may soon each be eligible for 12 weeks of FMLA leave. **FAIR Leave Act Passed**: It has passed the Senate and awaits presidential approval. **Expanded Family Medical Leave**: Review support options for family health issues.",
+    "takeaway": "Review the latest FMLA regulations and communicate any changes to employees, reassessing family support policies.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+   },
+   {
+    "title": "Front-line workers say they’re not empowered to help customers",
+    "summary": "**Lack of Customer Support Empowerment**: Frontline workers report feeling lacking in authority to assist customers. **Investment in Training & Development**: Fewer than 1 in 5 felt prepared to effectively deliver on customer service goals. **Customer Service Improvement**: Explore ways to empower frontline staff to handle customer interactions.",
+    "takeaway": "Review frontline employee customer service experiences, implement additional training and empowerment, and gather customer feedback to identify areas for improvement.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/"
+   },
+   {
+    "title": "Is the holiday bonus disappearing?",
+    "summary": "**Holiday Bonus Disappearing Concerns**: Glassdoor reviews often juxtapose holiday bonus cuts against record profits or productivity. **Potential for Decreased Morale**: Employee frustration may be increasing. **Review Compensation Policies**: Ensure employee efforts are adequately recognized and rewarded.",
+    "takeaway": "Review holiday bonus policies, express appreciation for employee efforts, and increase transparency in the compensation system to maintain morale.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/"
+   }
+  ],
+  "analysis": {
+   "title": "The Good Jobs Strategy — why investing in store staff pays off for retailers",
+   "theory": "The Good Jobs Strategy argues that retailers can achieve both lower costs and better service by investing in their store employees. It moves away from the traditional approach of minimizing labor costs and instead focuses on stable schedules, training, and adequate staffing. **Investing in employees** leads to improved customer satisfaction.",
+   "methodology": "Research involves comparing the operating and employee management practices of successful retailers. It uses **cost structure analysis** and **customer satisfaction surveys** to measure impact. Primarily employs case studies and data analysis.",
+   "trend": "Recent research examines whether the Good Jobs Strategy remains effective in the age of digital transformation. There’s increased focus on balancing **automation and workforce allocation**. The importance of **ongoing employee training** is emphasized.",
+   "practice": "At the store level, check the **stability of employee schedules**. Review the **content and frequency of employee training programs**. Observe **employee capabilities during customer interactions**.",
+   "source": "Zeynep Ton (2012), Harvard Business Review",
+   "url": "https://hbr.org/2012/01/why-good-jobs-are-good-for-retailers"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제60조 (Annual paid leave)",
+   "summary": "An employee who attends **80% or more of the year gets 15 days** of paid leave. Under one year: one day per month of full attendance. After three years, one extra day every two years, **capped at 25 days**.",
+   "store_link": "Leave gets pushed back in peak season. Check **leave usage by store** in the Compliance tab each quarter and plan leave around peak weeks.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제60조"
+  }
+ }
+}
