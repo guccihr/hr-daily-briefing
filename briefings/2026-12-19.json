@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-19",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-19T00:23:31.863Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+    "summary": "미래까지 40%의 미국 직원들이 이직을 고려하고 있으며, 절반 이상이 현재 직책에 갇혀 있다고 느끼고 있습니다. **이직 의향 증가**는 번아웃과 관련이 있습니다. **직원 유지 전략**이 필요합니다.",
+    "takeaway": "매장 내 직원들의 이직 의향을 파악하고, 번아웃 방지를 위한 지원 프로그램을 점검해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/"
+   },
+   {
+    "title": "Kering boss Luca de Meo turns on Gucci staff in blistering town hall",
+    "summary": "케링의 루카 데 메오 CEO가 타운홀 미팅에서 구찌 직원들을 비판했습니다.",
+    "takeaway": "매장 관리자들과의 소통 방식을 점검하고, 직원들의 의견을 경청하는 문화를 조성해야 합니다.",
+    "source": "Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORVhCMnJjSFZOXzIwQ0FQWG9LemMtcW9mcWNhcWpoX1h2WW02Mkp5bEZ2ejJfa05BUGh3TW9HMzEtR0ZlZUM3N21pZF9XN0MySlE4bkhvYldpaHdtZlJ5bnVHVDgtdUtUeE5hbmlmUllrM3UwTm9tNE9BbjBPaDZ2ZmxHUHk?oc=5"
+   },
+   {
+    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+    "summary": "FAIR Leave Act가 상원을 통과하여, 배우자가 동일 고용주에게 근무할 경우 각자 최대 12주간의 FMLA 휴가를 받을 수 있게 됩니다. **가족 휴가 정책**을 업데이트해야 합니다. **법규 준수**가 중요합니다.",
+    "takeaway": "새로운 FMLA 정책에 대한 직원 교육을 실시하고, 관련 서류를 최신 상태로 유지해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+   }
+  ],
+  "analysis": {
+   "title": "심리적 안전감 — 말해도 괜찮다는 믿음이 팀 학습을 만든다",
+   "theory": "심리적 안전감은 팀 구성원들이 **실수를 하거나 의견을 제시해도 비난받지 않을 것**이라는 믿음입니다. 이는 팀 학습 행동을 촉진하며, 궁극적으로 팀 성과 향상에 기여합니다. **상호 존중과 신뢰**가 기반이 되어야 합니다.",
+   "methodology": "심리적 안전감은 주로 설문 조사를 통해 측정됩니다. **팀 구성원들의 주관적인 경험**을 묻는 질문들을 통해 평가하며, 예를 들어 '팀에서 아이디어를 제시하기에 안전하다고 생각하십니까?'와 같은 질문이 사용됩니다. 연구에서는 **팀 성과와 학습 행동 간의 관계**를 분석하여 심리적 안전감의 효과를 검증합니다.",
+   "trend": "최근 연구는 심리적 안전감의 **다양한 측면**에 주목하고 있습니다. 리더십 스타일, 조직 문화, 그리고 개인의 특성이 심리적 안전감에 미치는 영향에 대한 연구가 활발합니다. **팀 구성원의 다양성**이 심리적 안전감에 미치는 영향도 중요하게 다뤄지고 있습니다.",
+   "practice": "매장에서는 **직원들이 자유롭게 질문하고 피드백을 주고받는 분위기**를 확인해야 합니다. **실수에 대한 낙인**을 줄이고, 건설적인 대화를 장려하는 활동을 점검합니다. 팀 회의에서 다양한 의견이 제시되는지 관찰하고, **개방적인 소통**을 지원하는지 확인합니다.",
+   "source": "Edmondson (1999), Administrative Science Quarterly 44(2)",
+   "url": "https://doi.org/10.2307/2666999"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제61조 (연차 유급휴가의 사용 촉진)",
+   "summary": "사용자가 정해진 시기에 **남은 연차 일수를 서면으로 알리고 사용 시기를 정하도록 촉구**했는데도 근로자가 쓰지 않으면, 사용하지 않은 휴가에 대한 **보상 의무가 없다**. 절차를 지키지 않으면 보상 의무가 남는다.",
+   "store_link": "사용 촉진은 **기한과 서면 통지**가 핵심이다. Compliance 탭의 사용 촉진 대상자 수를 보고, 통지 시기를 놓치지 않게 일정에 넣는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제61조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+    "summary": "40% of US workers are considering leaving by 2027, and over half feel stuck in their current positions. **Increased turnover intentions** are linked to burnout. **Employee retention strategies** are needed.",
+    "takeaway": "Check employee morale and burnout levels in stores, and review retention programs.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/"
+   },
+   {
+    "title": "Kering boss Luca de Meo turns on Gucci staff in blistering town hall",
+    "summary": "Kering CEO Luca de Meo criticized Gucci staff at a town hall meeting.",
+    "takeaway": "Review manager communication styles and ensure a culture of listening to employee feedback.",
+    "source": "Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORVhCMnJjSFZOXzIwQ0FQWG9LemMtcW9mcWNhcWpoX1h2WW02Mkp5bEZ2ejJfa05BUGh3TW9HMzEtR0ZlZUM3N21pZF9XN0MySlE4bkhvYldpaHdtZlJ5bnVHVDgtdUtUeE5hbmlmUllrM3UwTm9tNE9BbjBPaDZ2ZmxHUHk?oc=5"
+   },
+   {
+    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+    "summary": "The FAIR Leave Act passed the Senate, potentially allowing spouses working for the same employer to each take up to 12 weeks of FMLA leave. **Family leave policies** need updating. **Legal compliance** is crucial.",
+    "takeaway": "Communicate the new FMLA policy to employees and ensure all related documentation is up-to-date.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+   }
+  ],
+  "analysis": {
+   "title": "Psychological safety — the shared belief that it is safe to speak up",
+   "theory": "Psychological safety is the shared belief that team members can **take interpersonal risks without fear of negative consequences**. It fosters learning behaviors, ultimately improving team performance. **Mutual respect and trust** are essential.",
+   "methodology": "Psychological safety is primarily measured through surveys. These surveys assess **team members’ subjective experiences** using questions like, 'Do you feel safe taking risks and speaking up on this team?' Research analyzes **the relationship between learning behaviors and team performance** to validate psychological safety's impact.",
+   "trend": "Recent research focuses on **various facets of psychological safety**. Studies explore how leadership styles, organizational culture, and individual characteristics influence it. **The impact of team member diversity** on psychological safety is also a key area of investigation.",
+   "practice": "At the store level, observe whether **employees feel comfortable asking questions and providing feedback**. Check for **stigma associated with mistakes** and encourage constructive dialogue. Monitor if diverse opinions are shared in team meetings and if **open communication** is supported.",
+   "source": "Edmondson (1999), Administrative Science Quarterly 44(2)",
+   "url": "https://doi.org/10.2307/2666999"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제61조 (Encouraging use of annual leave)",
+   "summary": "If the employer **notifies remaining leave in writing and urges the employee to schedule it** at the set times, and the employee still does not use it, the employer **owes no payout** for the unused days. Skip the procedure and the payout duty remains.",
+   "store_link": "The procedure turns on **deadlines and written notice**. Use the count of staff needing a reminder in the Compliance tab and put the notice dates on the calendar.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제61조"
+  }
+ }
+}
