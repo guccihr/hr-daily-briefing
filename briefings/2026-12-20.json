@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-20",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-19T23:54:57.956Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+    "summary": "미래까지 4명의 미국 근로자 중 10명은 퇴사를 고려하고 있으며, 응답자의 절반 이상이 현재 직책에 갇혀 있다고 느낍니다. **직무 만족도 저하**가 주요 원인으로, **번아웃**과 **직무 정체**가 언급되었습니다.",
+    "takeaway": "매장 내 직원들의 **이직 의향**을 파악하고, **번아웃 예방**을 위한 지원 프로그램을 점검해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/"
+   },
+   {
+    "title": "Burnout and “Boring” Advertising: Kering CEO Blames Gucci Employees for the Brand’s Crisis",
+    "summary": "케링 CEO는 구찌 직원들의 문제점을 지적하며 브랜드 위기의 원인으로 꼽았습니다.",
+    "takeaway": "매장 관리자와 협력하여 **직원들의 업무 태도**와 **서비스 품질**을 점검하고 개선해야 합니다.",
+    "source": "Oninvest",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmoyeEJJTnlJWWltOGNrUzBIaF85RmhNU1BHVGZZVkxVbnpIS2ZPM190UHMwSjJ6ZnRwc2JLYTBDLVhvUDFsWU1sTTctdi1FX25qbkpSZVFzYXlIUTg3NTVuakJ5OW50cDlOeWRxN01kdTI0U1VyNXhIUlVSNUUwTklERm9JWEg0ZlUtMlBvWmVURURCdU5IckpBZFRqRlkxY0FQODJvMEt1VlhkTm11M2RtVklZRzFxOWhr?oc=5"
+   },
+   {
+    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+    "summary": "상위 임원이 같은 회사에서 근무하는 부부의 경우, 각자 최대 12주간의 FMLA 휴가를 받을 수 있도록 하는 법안이 상원을 통과했습니다. **가족 휴가** 관련 정책 변경에 대비해야 합니다.",
+    "takeaway": "새로운 FMLA 법안 통과에 따른 **휴가 정책** 변경 사항을 확인하고, 직원들에게 안내해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+   }
+  ],
+  "analysis": {
+   "title": "이직과 성과 — 이직률은 조직 성과를 얼마나 깎는가",
+   "theory": "직원 이직은 기업 성과에 영향을 미칩니다. **이직률이 높을수록** 기업의 전반적인 성과가 낮아지는 경향이 있습니다. 하지만 산업, 이직 유형, 성과 측정 방식에 따라 그 영향력은 달라집니다.",
+   "methodology": "연구자들은 다양한 산업의 여러 기업 데이터를 분석하여 이직률과 성과 간의 관계를 파악합니다. **메타 분석**을 통해 여러 연구 결과를 종합하여 일반적인 경향을 확인합니다. 이직률과 성과를 측정하는 다양한 방법이 사용됩니다.",
+   "trend": "최근 연구는 이직의 원인과 기업 성과에 미치는 영향의 복잡성을 더 깊이 파악하려 합니다. **특정 유형의 이직** (예: 고성과자 이직)이 기업에 미치는 영향에 대한 연구가 증가하고 있습니다. 또한, 이직 방지 노력의 효과를 측정하는 연구도 진행 중입니다.",
+   "practice": "매장에서는 **이직률 추이**를 주기적으로 확인해야 합니다. **주요 인재의 이직**에 대한 면담 기록을 검토하여 이직 원인을 파악하고 개선할 부분을 찾아야 합니다.  **팀 분위기**와 업무 환경에 대한 피드백을 수집하여 이직 방지에 활용합니다.",
+   "source": "Hancock, Allen, Bosco, McDaniel & Pierce (2013), Journal of Management 39(3)",
+   "url": "https://doi.org/10.1177/0149206311424943"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제17조 (근로조건의 명시)",
+   "summary": "근로계약을 맺을 때 **임금, 소정근로시간, 휴일, 연차 유급휴가** 등을 명시해야 한다. 임금의 구성항목·계산방법·지급방법과 근로시간·휴일·연차는 **서면으로 적어 근로자에게 교부**해야 한다.",
+   "store_link": "계약직·파트타임 채용이 잦은 매장일수록 빠뜨리기 쉽다. **입사 첫날 서면 교부 여부**를 온보딩 30일 점검 항목에 넣는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제17조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+    "summary": "4 in 10 US workers are eyeing the door going into 2027, with over half feeling stuck in their current positions. **Decreased job satisfaction** is a key factor, with **burnout** and **lack of career progression** cited.",
+    "takeaway": "Check on employee **retention risk** and review programs to prevent **burnout** in stores.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/"
+   },
+   {
+    "title": "Burnout and “Boring” Advertising: Kering CEO Blames Gucci Employees for the Brand’s Crisis",
+    "summary": "Kering CEO blamed Gucci employees for the brand's crisis, highlighting **employee accountability** as a key factor.",
+    "takeaway": "Collaborate with store managers to review **employee performance** and **service quality**.",
+    "source": "Oninvest",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmoyeEJJTnlJWWltOGNrUzBIaF85RmhNU1BHVGZZVkxVbnpIS2ZPM190UHMwSjJ6ZnRwc2JLYTBDLVhvUDFsWU1sTTctdi1FX25qbkpSZVFzYXlIUTg3NTVuakJ5OW50cDlOeWRxN01kdTI0U1VyNXhIUlVSNUUwTklERm9JWEg0ZlUtMlBvWmVURURCdU5IckpBZFRqRlkxY0FQODJvMEt1VlhkTm11M2RtVklZRzFxOWhr?oc=5"
+   },
+   {
+    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+    "summary": "The Senate passed the FAIR Leave Act, potentially allowing spouses working for the same employer to each take up to 12 weeks of FMLA leave. **Family leave** policies may need adjustment.",
+    "takeaway": "Review and communicate any changes to **leave policies** resulting from the new FMLA law.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+   }
+  ],
+  "analysis": {
+   "title": "Turnover and performance — how much employee turnover costs firm performance",
+   "theory": "Employee turnover impacts firm performance. **Higher turnover rates** generally correlate with lower overall firm performance. However, the strength of this relationship varies depending on the industry, type of turnover, and performance measure used.",
+   "methodology": "Researchers analyze data from various companies across different industries to understand the relationship between turnover and performance. **Meta-analysis** is used to synthesize findings from multiple studies and identify general trends. Different methods are used to measure turnover and performance.",
+   "trend": "Recent research focuses on understanding the complexities of turnover and its impact on firm performance. There's increased study of the impact of **specific types of turnover** (e.g., high-performing employee turnover). Research on the effectiveness of retention efforts is also expanding.",
+   "practice": "At the store level, regularly monitor **turnover trends**. Review exit interview records for **key talent departures** to identify root causes and areas for improvement. Gather feedback on **team morale** and the work environment to inform retention strategies.",
+   "source": "Hancock, Allen, Bosco, McDaniel & Pierce (2013), Journal of Management 39(3)",
+   "url": "https://doi.org/10.1177/0149206311424943"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제17조 (Stating working conditions)",
+   "summary": "When making an employment contract, the employer must state **wages, contractual working hours, holidays and annual paid leave**. Wage components, calculation and payment method, plus hours, holidays and leave, must be **given to the employee in writing**.",
+   "store_link": "Stores that often hire fixed-term and part-time staff are most likely to miss this. Add **written terms handed over on day one** to the 30-day onboarding check.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제17조"
+  }
+ }
+}
