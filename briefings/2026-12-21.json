@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-21",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-21T00:31:12.354Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+    "summary": "갤럽 조사에 따르면 미국인의 **공공 의료 시스템 지지**가 16년 만에 최고치를 기록했습니다. 민주당과 독립 유권자 사이에서 **공공 의료 시스템 선호**가 증가했습니다.",
+    "takeaway": "직원들의 의료 혜택 및 복지 관련 불만 사항을 확인하고, **의료 시스템 변화**에 대한 직원들의 의견을 수렴해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/"
+   },
+   {
+    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+    "summary": "2027년까지 **40%의 미국 직원**이 이직을 고려하고 있으며, **절반 이상**이 현재 직책에 갇혀 있다고 느낍니다. **3분의 1**은 소진을 이유로 꼽았습니다.",
+    "takeaway": "직원들의 이직 의향을 파악하고, **소진 방지**를 위한 프로그램 및 지원을 강화해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/"
+   },
+   {
+    "title": "Burnout and “Boring” Advertising: Kering CEO Blames Gucci Employees for the Brand’s Crisis",
+    "summary": "케링 CEO는 구찌 직원들의 **번아웃**과 **지루한 광고**를 구찌 브랜드 위기의 원인으로 지목했습니다.",
+    "takeaway": "직원들의 **업무 만족도**와 **창의성**을 높이기 위한 노력을 강화하고, **피드백 채널**을 활성화해야 합니다.",
+    "source": "Oninvest",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmoyeEJJTnlJWWltOGNrUzBIaF85RmhNU1BHVGZZVkxVbnpIS2ZPM190UHMwSjJ6ZnRwc2JLYTBDLVhvUDFsWU1sTTctdi1FX25qbkpSZVFzYXlIUTg3NTVuakJ5OW50cDlOeWRxN01kdTI0U1VyNXhIUlVSNUUwTklERm9JWEg0ZlUtMlBvWmVURURCdU5IckpBZFRqRlkxY0FQODJvMEt1VlhkTm11M2RtVklZRzFxOWhr?oc=5"
+   }
+  ],
+  "analysis": {
+   "title": "감정 노동 — 표면 행위와 내면 행위",
+   "theory": "감정 노동은 **서비스 직원이 감정 표현 규칙을 따르기 위해 감정을 조절하는 것**을 의미합니다. **표면적인 연기**는 감정을 억지로 꾸미는 것이고, **진정한 연기**는 실제로 감정을 변화시키려는 노력입니다. 이러한 차이는 직무 스트레스, 소진, 서비스 품질에 영향을 미칩니다.",
+   "methodology": "연구에서는 주로 **설문 조사**를 통해 감정 노동 경험을 측정합니다. **표면 연기 및 진정한 연기 정도**를 묻는 질문과 함께, 직무 만족도, 소진 정도, 고객 만족도 등을 함께 평가합니다. **자기 보고식 질문**이 일반적입니다.",
+   "trend": "최근 연구는 감정 노동의 **개인차**와 **사회적 맥락**에 더 주목합니다. **문화적 요인**과 **개인의 성격**이 감정 노동에 미치는 영향, 그리고 **조직의 지원**이 감정 노동의 부정적인 영향을 완화하는 방안에 대한 연구가 진행 중입니다.",
+   "practice": "매장에서는 **직원들의 감정 표현 방식**을 관찰하고, **업무 스트레스 요인**을 파악해야 합니다. **긍정적인 피드백**과 **감정 조절 교육**을 통해 직원들의 심리적 안녕을 지원하고, **업무 환경 개선**을 고려해야 합니다.",
+   "source": "Grandey (2000), Journal of Occupational Health Psychology 5(1)",
+   "url": "https://doi.org/10.1037/1076-8998.5.1.95"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제26조 (해고의 예고)",
+   "summary": "근로자를 해고하려면 **적어도 30일 전에 예고**해야 한다. 예고하지 않으면 **30일분 이상의 통상임금**을 지급해야 한다. 계속 근로한 기간이 **3개월 미만**인 경우 등은 예외다.",
+   "store_link": "수습 종료 시점의 계약 해지가 대표적인 분쟁 지점이다. Compliance 탭의 **수습 종료 예정자 목록**을 보고 판단과 통지를 미리 준비한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제26조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+    "summary": "According to Gallup, **support for a public healthcare system** among Americans has reached a 16-year high. **Preference for a public system** is increasing among Democrats and independents.",
+    "takeaway": "Review employee concerns regarding healthcare benefits and gather feedback on **potential changes to the healthcare system**.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/"
+   },
+   {
+    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+    "summary": "**40% of US workers** are considering leaving by 2027, and **more than half** feel stuck in their current positions. **One-third** cited burnout.",
+    "takeaway": "Assess employee turnover intentions and strengthen programs and support to **prevent burnout**.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/"
+   },
+   {
+    "title": "Burnout and “Boring” Advertising: Kering CEO Blames Gucci Employees for the Brand’s Crisis",
+    "summary": "The Kering CEO blamed **employee burnout** and **boring advertising** for the Gucci brand's crisis.",
+    "takeaway": "Strengthen efforts to improve **employee job satisfaction** and **creativity**, and activate **feedback channels**.",
+    "source": "Oninvest",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmoyeEJJTnlJWWltOGNrUzBIaF85RmhNU1BHVGZZVkxVbnpIS2ZPM190UHMwSjJ6ZnRwc2JLYTBDLVhvUDFsWU1sTTctdi1FX25qbkpSZVFzYXlIUTg3NTVuakJ5OW50cDlOeWRxN01kdTI0U1VyNXhIUlVSNUUwTklERm9JWEg0ZlUtMlBvWmVURURCdU5IckpBZFRqRlkxY0FQODJvMEt1VlhkTm11M2RtVklZRzFxOWhr?oc=5"
+   }
+  ],
+  "analysis": {
+   "title": "Emotional labor — surface acting and deep acting",
+   "theory": "Emotional labor refers to the process of service employees regulating their emotions to meet display rules. **Surface acting** involves faking emotions, while **deep acting** involves attempting to genuinely feel the required emotion. These approaches have different consequences for strain, burnout, and service performance.",
+   "methodology": "Research typically uses **surveys** to measure emotional labor experiences. Questions assess the **degree of surface and deep acting** alongside job satisfaction, burnout, and customer satisfaction. **Self-reported questionnaires** are commonly used.",
+   "trend": "Recent research focuses more on **individual differences** and the **social context** of emotional labor. Studies examine how **cultural factors** and **personality** influence emotional labor, and how **organizational support** can mitigate its negative effects.",
+   "practice": "At the store level, observe **employee emotional expression** and identify **sources of work-related stress**. Provide **positive feedback** and emotional regulation training to support employee well-being, and consider **work environment improvements**.",
+   "source": "Grandey (2000), Journal of Occupational Health Psychology 5(1)",
+   "url": "https://doi.org/10.1037/1076-8998.5.1.95"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제26조 (Advance notice of dismissal)",
+   "summary": "Dismissal requires **at least 30 days' advance notice**. Without it, the employer must pay **at least 30 days of ordinary wages**. Exceptions include employees with **less than three months** of continuous service.",
+   "store_link": "Ending a contract at the close of probation is a classic dispute point. Use the **probation-ending list** in the Compliance tab to prepare the decision and notice in advance.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제26조"
+  }
+ }
+}
