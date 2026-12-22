@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-22",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-22T02:49:39.727Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Creative perks — and cash — go a long way for workers",
+    "summary": "직원들은 지속적으로 어려움을 겪고 있으며, 기업은 이를 지원할 수 있습니다. **직원 지원 방안**을 고려해야 합니다. **직원들의 어려움**을 파악해야 합니다.",
+    "takeaway": "매장 내 직원들의 어려움에 대한 정기적인 피드백을 수집하고, 지원 방안을 모색해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/"
+   },
+   {
+    "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
+    "summary": "나이키는 최근 분기 매출 11% 감소에 따라 비용 절감을 위해 채용을 제한하고 출장 예산을 삭감하고 있습니다. **비용 절감**은 필수입니다. **인력 감축** 가능성을 고려해야 합니다.",
+    "takeaway": "매출 감소 추세에 대비하여 불필요한 비용을 줄이고, 인력 운영 계획을 재검토해야 합니다.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/"
+   },
+   {
+    "title": "Kering chief backtracks on criticism of ‘depressed’ Gucci staff",
+    "summary": "케링 CEO는 '우울한' 구찌 직원들에 대한 비판을 철회했습니다.",
+    "takeaway": "직원들의 사기를 높이기 위한 노력을 강화하고, 직원들의 의견을 적극적으로 수렴해야 합니다.",
+    "source": "Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzJMa2VZSFlwdjhNM3hsaWZGeVk4UXVyRndCUUtnVkFKaVlNbnNIN0FicTViTHNUdFBrbGZXdW9EdXktbm9MdGlLMWtpSTFpQzRoV1FIVlo0X2Z2cEFGeW9xWS11TUJQNms3dDE3UXNwa1FzeXRCREVQWFhoQ21RQWFFbmQ?oc=5"
+   }
+  ],
+  "analysis": {
+   "title": "현실적 직무 소개(RJP) — 채용 때 좋은 점만 말하지 않기",
+   "theory": "실직적 직무 예비 심사(Realistic Job Preview, RJP)는 **구직자에게 직무의 긍정적 측면과 부정적 측면 모두를 솔직하게 제시하는 것**을 의미합니다. 이는 **채용 후 이직률을 낮추고**, 구직자가 직무에 대한 현실적인 기대를 갖도록 돕습니다. Phillips (1998) 연구에 따르면, RJP는 초기 기대치를 정확하게 설정하는 데 기여합니다.",
+   "methodology": "RJP의 효과는 주로 실험 연구나 설문 조사를 통해 측정됩니다. 연구에서는 **실제 직무 경험과 예상했던 경험을 비교**하고, 이직 의도를 측정합니다. Phillips (1998) 연구는 직무 예비 심사가 채용 과정에 미치는 영향을 분석했습니다.",
+   "trend": "최근 연구는 RJP의 **시기와 전달 방식**이 효과에 미치는 영향을 강조합니다. 온라인 채용 플랫폼과 비디오를 활용하여 RJP를 제공하는 방식이 증가하고 있습니다. **가상현실(VR)을 활용한 RJP**에 대한 관심도 높아지고 있습니다.",
+   "practice": "매장에서는 **채용 과정에서 직무 설명 시, 고객 응대 스트레스, 팀 협업의 어려움 등 현실적인 측면을 언급**하는지 확인하십시오. 신규 채용자에게 **멘토링 프로그램에서 직무의 어려움에 대한 조언**을 제공하는지 점검하십시오. **구직자가 질문할 기회를 충분히 제공**하고, 솔직하게 답변하는지 확인하십시오.",
+   "source": "Phillips (1998), Academy of Management Journal 41(6)",
+   "url": "https://doi.org/10.5465/256964"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제76조의2 (직장 내 괴롭힘의 금지)",
+   "summary": "사용자나 근로자는 **직장에서의 지위나 관계의 우위**를 이용해, 업무상 적정 범위를 넘어 다른 근로자에게 **신체적·정신적 고통을 주거나 근무환경을 악화**시켜서는 안 된다.",
+   "store_link": "소규모 매장은 관계가 닫혀 있어 문제가 드러나기 어렵다. **eNPS·펄스가 급락한 매장**은 리더십 신호로 보고 SM 면담과 익명 채널을 점검한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제76조의2"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Creative perks — and cash — go a long way for workers",
+    "summary": "Employees continuously struggle, and employers can help. **Consider employee support measures**. **Understand employee difficulties**.",
+    "takeaway": "Regularly collect feedback from store staff regarding their challenges and explore potential support options.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/"
+   },
+   {
+    "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
+    "summary": "Nike is limiting hiring and cutting travel budgets due to an 11% revenue decline. **Cost reduction is essential**. **Consider potential workforce reductions**.",
+    "takeaway": "In light of declining sales trends, review staffing levels and identify areas for cost reduction.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/"
+   },
+   {
+    "title": "Kering chief backtracks on criticism of ‘depressed’ Gucci staff",
+    "summary": "Kering CEO backtracked on criticism of 'depressed' Gucci staff.",
+    "takeaway": "Prioritize initiatives to enhance employee morale and actively solicit feedback from your team.",
+    "source": "Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzJMa2VZSFlwdjhNM3hsaWZGeVk4UXVyRndCUUtnVkFKaVlNbnNIN0FicTViTHNUdFBrbGZXdW9EdXktbm9MdGlLMWtpSTFpQzRoV1FIVlo0X2Z2cEFGeW9xWS11TUJQNms3dDE3UXNwa1FzeXRCREVQWFhoQ21RQWFFbmQ?oc=5"
+   }
+  ],
+  "analysis": {
+   "title": "Realistic job previews — telling candidates the hard parts too",
+   "theory": "Realistic Job Previews (RJPs) involve **presenting job candidates with both the positive and negative aspects of a role** honestly. This aims to **reduce early turnover** and help candidates form realistic job expectations. Phillips (1998) research suggests RJPs contribute to more accurate initial expectations.",
+   "methodology": "The effectiveness of RJPs is typically measured through experimental studies or surveys. Research often **compares actual job experiences with candidates' initial expectations** and assesses turnover intentions. Phillips (1998) analyzed the impact of job previews on the hiring process.",
+   "trend": "Recent research emphasizes the **importance of timing and medium** in RJP effectiveness. The use of online platforms and videos to deliver RJPs is increasing. There's growing interest in **virtual reality (VR) RJPs**.",
+   "practice": "At the store level, check if **job descriptions include realistic aspects like customer service stress or team collaboration challenges**. Verify if **mentorship programs offer advice on job difficulties** to new hires. Ensure **candidates have ample opportunity to ask questions** and receive honest answers.",
+   "source": "Phillips (1998), Academy of Management Journal 41(6)",
+   "url": "https://doi.org/10.5465/256964"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제76조의2 (Prohibition of workplace harassment)",
+   "summary": "No employer or employee may use **superiority of position or relationship** at work to cause another employee **physical or mental suffering, or worsen the work environment**, beyond what the job properly requires.",
+   "store_link": "Small stores are closed circles where problems stay hidden. Treat a store with a **sharp drop in eNPS or pulse** as a leadership signal: talk to the store manager and check the anonymous channel.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제76조의2"
+  }
+ }
+}
