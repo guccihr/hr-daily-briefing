@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-23",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-23T01:24:06.381Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Proper 21 settles charges it pressured pregnant worker to take leave before due date",
+    "summary": "**임신한 직원에게 출산 휴가 연장을 강요하고 해고한 레스토랑**이 6만 달러의 벌금을 내야 합니다. 이는 임신과 관련된 부당 해고 가능성을 시사합니다.",
+    "takeaway": "**출산 휴가 관련 정책**을 검토하고, 직원들이 법적 권리를 침해받지 않도록 주의해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/"
+   },
+   {
+    "title": "Lack of L&D means companies may have to limit the scope of their work",
+    "summary": "**L&D 부족**은 핵심 전문 지식의 제한을 초래하고, 단기적인 이익을 위해 인재 개발을 포기하게 만듭니다. 이는 장기적인 인력 확보에 어려움을 야기할 수 있습니다.",
+    "takeaway": "**직원 역량 강화 프로그램**의 필요성을 평가하고, 지속적인 교육 및 개발 투자를 고려해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/lack-of-ld-means-companies-may-have-to-limit-the-scope-of-their-work/886547/"
+   },
+   {
+    "title": "Creative perks — and cash — go a long way for workers",
+    "summary": "**창의적인 복지 혜택과 현금**은 직원들의 어려움을 해결하는 데 도움이 될 수 있습니다. 직원들의 니즈를 충족시키기 위한 다양한 보상 방안을 모색해야 합니다.",
+    "takeaway": "**직원 만족도 조사**를 실시하여, 현재 제공하는 복지 혜택이 효과적인지 확인하고 개선 방안을 검토해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/"
+   }
+  ],
+  "analysis": {
+   "title": "직무 요구–자원 모형(JD-R) — 번아웃과 몰입을 한 틀로 보기",
+   "theory": "이론은 직무의 특징을 두 가지로 나눕니다. **직무 요구**는 업무량, 감정 노동, 불규칙한 근무 시간 등을 의미하며, **직무 자원**은 자율성, 지원, 피드백, 성장 기회 등을 의미합니다. 요구가 많으면 소진으로 이어지고, 자원이 풍부하면 몰입으로 이어집니다. 자원은 높은 요구를 완화하는 역할을 합니다.",
+   "methodology": "연구에서는 설문 조사를 통해 직무 요구와 자원을 측정합니다. **직원들은 각 항목에 대해 동의 정도를 평가**합니다.  종종, 소진 및 몰입 수준을 측정하는 추가 질문이 포함됩니다.",
+   "trend": "최근 연구는 직무 요구와 자원의 상호작용에 더 집중하고 있습니다. **개인의 특성(예: 성격, 이전 경험)이 어떻게 영향을 미치는지**도 조사합니다. 또한, 다양한 문화권에서의 적용 가능성을 탐구합니다.",
+   "practice": "매장에서는 **업무량의 적절성**을 확인하고, **팀원 간의 지원**이 충분한지 점검해야 합니다.  **정기적인 피드백 제공**과 **성장 기회**를 제공하는지 살펴봅니다. 개인별 평가 없이, 팀 전체의 상황을 파악하는 데 집중합니다.",
+   "source": "Bakker & Demerouti (2007), Journal of Managerial Psychology 22(3)",
+   "url": "https://doi.org/10.1108/02683940710733115"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제50조 (근로시간)",
+   "summary": "근로시간은 휴게시간을 빼고 **1주 40시간, 1일 8시간**을 넘을 수 없다. 작업을 위해 사용자의 지휘·감독 아래 있는 **대기시간도 근로시간**으로 본다.",
+   "store_link": "오픈 준비, 마감 정산, 재고 조사로 남는 시간도 근로시간이다. 매장 근무표에 **오픈·마감 준비 시간이 들어가 있는지** 확인한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Proper 21 settles charges it pressured pregnant worker to take leave before due date",
+    "summary": "A restaurant **pressured a pregnant worker to take leave** and subsequently fired her for requesting an extension, resulting in a $60,000 penalty. This highlights potential issues with maternity leave practices.",
+    "takeaway": "**Review maternity leave policies** to ensure compliance and prevent potential legal challenges related to employee rights.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/"
+   },
+   {
+    "title": "Lack of L&D means companies may have to limit the scope of their work",
+    "summary": "**Lack of L&D** can limit critical expertise and lead companies to forgo talent development for short-term gains. This can create long-term workforce challenges.",
+    "takeaway": "**Assess the need for employee development programs** and consider investing in ongoing training and skill enhancement.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/lack-of-ld-means-companies-may-have-to-limit-the-scope-of-their-work/886547/"
+   },
+   {
+    "title": "Creative perks — and cash — go a long way for workers",
+    "summary": "**Creative perks and cash** can help address employee struggles and improve satisfaction. Explore diverse reward options to meet employee needs.",
+    "takeaway": "**Conduct employee satisfaction surveys** to assess the effectiveness of current benefits and identify areas for improvement.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/"
+   }
+  ],
+  "analysis": {
+   "title": "Job Demands–Resources (JD-R) — one frame for burnout and engagement",
+   "theory": "The theory divides job features into two categories: **job demands** (workload, emotional labor, irregular schedules) and **job resources** (autonomy, support, feedback, growth opportunities). Demands lead to exhaustion, while resources drive engagement. Resources buffer the impact of high demands.",
+   "methodology": "Research typically uses surveys to measure job demands and resources. **Employees rate their agreement with statements** about each item. Additional questions often assess levels of exhaustion and engagement.",
+   "trend": "Recent research focuses more on the interaction between job demands and resources. **It investigates how individual characteristics** (e.g., personality, prior experience) influence the relationship.  The applicability across different cultures is also being explored.",
+   "practice": "At the store level, check **the appropriateness of workload**. Assess whether **team member support** is sufficient. Review whether **regular feedback** and **growth opportunities** are provided. Focus on overall team conditions, not individual employee scoring.",
+   "source": "Bakker & Demerouti (2007), Journal of Managerial Psychology 22(3)",
+   "url": "https://doi.org/10.1108/02683940710733115"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제50조 (Working hours)",
+   "summary": "Working hours, excluding breaks, may not exceed **40 hours a week and 8 hours a day**. **Waiting time** under the employer's direction counts as working hours.",
+   "store_link": "Time spent on opening prep, closing and stock counts is working time. Check that store schedules **include opening and closing prep**.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+  }
+ }
+}
