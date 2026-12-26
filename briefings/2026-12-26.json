@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-26",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-26T01:10:33.670Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "직원들의 괴롭힘 목격 비율이 지난 한 해 동안 10% 포인트 증가했습니다. **직장 내 괴롭힘 증가**에 대한 새로운 연구 결과입니다.",
+    "takeaway": "매장 내 괴롭힘 발생 시 즉시 대응하고, 관련 교육을 강화하여 안전한 근무 환경을 조성해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   },
+   {
+    "title": "Proper 21 settles charges it pressured pregnant worker to take leave before due date",
+    "summary": "워싱턴 D.C. 소재 레스토랑이 임신한 직원을 출산 예정일보다 먼저 휴가를 내도록 압박한 혐의로 6만 달러를 지불합니다. **임신 관련 차별 금지**에 대한 주의가 필요합니다.",
+    "takeaway": "출산휴가 관련 정책을 재검토하고, 임산부 직원 지원을 위한 명확한 지침을 마련해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/"
+   },
+   {
+    "title": "J.C. Penney falls further behind as Q3 sales plummet",
+    "summary": "J.C. Penney의 3분기 매출이 급락했습니다. **매출 부진**에도 불구하고 블랙프라이데이 판매량은 작년보다 증가했습니다.",
+    "takeaway": "매출 부진 원인을 파악하고, 고객 경험 개선 및 서비스 품질 향상을 위한 노력을 강화해야 합니다.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/"
+   }
+  ],
+  "analysis": {
+   "title": "신규 입사자 조직사회화 — 초기 적응이 근속을 좌우한다",
+   "theory": "**새내기 조직 사회화**는 새로운 직원이 조직에 적응하는 과정을 설명합니다. **역할 명확성, 자기 효능감, 사회적 수용**이 적응에 중요한 영향을 미칩니다. 이러한 요소들은 입사 초기 정보 탐색과 온보딩 프로그램에 의해 영향을 받습니다.",
+   "methodology": "연구는 **메타 분석**을 통해 다양한 연구 결과를 종합합니다. **역할 명확성**은 직무 설명서, **자기 효능감**은 직무 수행 능력에 대한 신뢰, **사회적 수용**은 동료와의 관계를 측정합니다. 설문 조사와 인터뷰를 통해 데이터를 수집하고 분석합니다.",
+   "trend": "최근 연구는 **개인의 특성**과 **조직 문화**의 영향을 더 고려합니다. **디지털 온보딩**과 **멘토링 프로그램**의 효과에 대한 관심이 높아지고 있습니다.  새내기의 경험에 대한 질적 연구가 증가하고 있습니다.",
+   "practice": "새내기들이 **업무 내용을 명확하게 이해**하는지 확인하십시오. **자신감**을 갖고 업무를 수행할 수 있도록 지원하십시오. **팀원들과 긍정적인 관계**를 형성할 수 있도록 기회를 제공하십시오.",
+   "source": "Bauer, Bodner, Erdogan, Truxillo & Tucker (2007), Journal of Applied Psychology 92(3)",
+   "url": "https://doi.org/10.1037/0021-9010.92.3.707"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제55조 (휴일)",
+   "summary": "사용자는 근로자에게 **1주에 평균 1회 이상의 유급휴일**을 보장해야 한다. 대통령령으로 정하는 **공휴일도 유급으로 보장**하되, 근로자대표와 서면 합의하면 다른 근로일로 대체할 수 있다.",
+   "store_link": "매장은 주말·공휴일이 가장 바쁘다. 공휴일 근무를 다른 날로 바꿨다면 **대체 휴일이 실제로 부여됐는지** 근무표에서 확인한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제55조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "The percentage of U.S. employees who have witnessed harassment has jumped 10 points in the last year. **Workplace violence is on the rise**. A new study highlights this.",
+    "takeaway": "Review current harassment prevention policies and training programs to ensure effectiveness and address any reported incidents promptly.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   },
+   {
+    "title": "Proper 21 settles charges it pressured pregnant worker to take leave before due date",
+    "summary": "A Washington, D.C.-based restaurant will pay $60,000 after allegedly pressuring a pregnant worker to take leave before her due date. **Ensure compliance with pregnancy-related protections**. This highlights potential legal risks.",
+    "takeaway": "Review leave policies and practices to ensure compliance with legal requirements and prevent potential discrimination claims related to pregnancy.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/"
+   },
+   {
+    "title": "J.C. Penney falls further behind as Q3 sales plummet",
+    "summary": "J.C. Penney falls further behind as Q3 sales plummet. **Sales decline** despite higher Black Friday sales compared to last year.",
+    "takeaway": "Analyze sales data to identify areas for improvement and consider strategies to enhance customer experience and drive sales growth.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/"
+   }
+  ],
+  "analysis": {
+   "title": "Newcomer adjustment during organizational socialization",
+   "theory": "Newcomer adjustment during organizational socialization explains how new employees adapt to an organization. **Role clarity, self-efficacy, and social acceptance** are key factors in this adjustment. These elements are influenced by initial information seeking and onboarding programs.",
+   "methodology": "Research uses **meta-analysis** to synthesize findings from multiple studies. **Role clarity** is measured through job descriptions, **self-efficacy** through confidence in job performance, and **social acceptance** through peer relationships. Data is collected and analyzed using surveys and interviews.",
+   "trend": "Recent research increasingly considers the influence of **individual characteristics** and **organizational culture**. There's growing interest in the effectiveness of **digital onboarding** and **mentoring programs**. Qualitative research focusing on newcomer experiences is increasing.",
+   "practice": "Ensure newcomers **clearly understand their job responsibilities**. Support them to build **confidence** in their work. Provide opportunities for them to build **positive relationships** with team members.",
+   "source": "Bauer, Bodner, Erdogan, Truxillo & Tucker (2007), Journal of Applied Psychology 92(3)",
+   "url": "https://doi.org/10.1037/0021-9010.92.3.707"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제55조 (Holidays)",
+   "summary": "Employers must guarantee **at least one paid holiday a week on average**. **Public holidays** set by decree are also paid, and may be swapped for another working day by written agreement with the employee representative.",
+   "store_link": "Weekends and public holidays are a store's busiest days. Where holiday work was swapped, check the schedule to confirm **the substitute day off was actually given**.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제55조"
+  }
+ }
+}
