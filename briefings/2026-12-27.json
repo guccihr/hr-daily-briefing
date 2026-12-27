@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-27",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-27T00:37:46.354Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Employers scale food budgets to meet rising attendance",
+    "summary": "직원 식사 예산은 출석률 증가에도 불구하고 3분기 일일 직원당 평균 10.85달러로 유지되었습니다. **식사 예산 유지** **출석률 증가** **직원 복지**",
+    "takeaway": "매장별 식사 지원 현황을 점검하여, 출석률 변화에 따른 예산 조정 필요성을 검토하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/"
+   },
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "새로운 연구에 따르면, 지난 1년 동안 괴롭힘을 목격한 미국 직원 비율이 10%포인트 증가했습니다. **직장 내 괴롭힘 증가** **안전한 근무 환경** **직원 지원**",
+    "takeaway": "매장 내 괴롭힘 예방 교육을 강화하고, 피해 직원 지원 시스템을 재점검하여 안전한 근무 환경을 조성하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   },
+   {
+    "title": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
+    "summary": "SHRM, LinkedIn, Indeed 등 주요 채용 플랫폼이 백악관 AI 인력 개발 이니셔티브에 참여했습니다. **AI 인력 개발** **채용 플랫폼 협력** **미래 인재 확보**",
+    "takeaway": "AI 관련 채용 트렌드를 지속적으로 모니터링하고, 새로운 인재 확보 전략을 수립하여 경쟁력을 강화하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/"
+   }
+  ],
+  "analysis": {
+   "title": "서비스–수익 사슬 — 직원 만족이 고객 충성과 수익으로 이어지는 경로",
+   "theory": "이론은 **직원 만족**이 고객 만족을 통해 수익으로 이어진다는 핵심 아이디어입니다. 고객 충성도는 고객 만족과 서비스 가치에서 비롯됩니다. **고객 만족**은 다시 직원들의 만족도와 생산성에 달려있습니다.",
+   "methodology": "연구는 주로 설문조사, 고객 데이터 분석, 그리고 **직원-고객 상호작용 관찰**을 통해 진행됩니다. 고객 만족도, 직원 만족도, 그리고 수익성 지표 간의 상관관계를 분석합니다. **데이터 분석**을 통해 각 단계의 연결고리를 파악합니다.",
+   "trend": "최근 연구는 디지털 서비스와 **개인화된 고객 경험**에 대한 직원 역할의 중요성을 강조합니다. 또한, **직원 역량 강화**와 지속적인 교육의 필요성이 부각되고 있습니다. 서비스 품질과 직원 경험 간의 연관성에 대한 관심이 높아지고 있습니다.",
+   "practice": "매장에서는 **직원 피드백 채널**을 점검하고, 팀워크를 강화하는 활동을 확인합니다. 고객 응대 프로세스의 효율성을 평가하고, **직원 교육 프로그램**의 효과를 검토합니다. 직원들의 업무 환경 개선 노력을 관찰합니다.",
+   "source": "Heskett, Jones, Loveman, Sasser & Schlesinger, Harvard Business Review",
+   "url": "https://hbr.org/2008/07/putting-the-service-profit-chain-to-work"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제56조 (연장·야간 및 휴일 근로)",
+   "summary": "연장근로에는 **통상임금의 50% 이상**을 더 줘야 한다. 휴일근로는 **8시간 이내 50%, 8시간 초과분 100%** 가산이고, 밤 10시부터 오전 6시 사이 야간근로에도 50%를 더한다.",
+   "store_link": "세일 기간의 연장 영업과 휴일 근무는 가산 대상이다. **휴일근무 건수가 많은 매장**은 인건비와 피로가 함께 쌓이므로 증원 검토 대상으로 본다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제56조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Employers scale food budgets to meet rising attendance",
+    "summary": "The average daily food investment per employee remained at $10.85 in the third quarter, despite increased attendance. **Food budget stability** **Increased attendance** **Employee welfare**",
+    "takeaway": "Review current food support per store to assess if adjustments are needed based on attendance fluctuations.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/"
+   },
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "A new study shows the percentage of U.S. employees who have witnessed harassment has jumped 10 points in the last year. **Rise in workplace harassment** **Safe working environment** **Employee support**",
+    "takeaway": "Reinforce harassment prevention training and review support systems for affected employees to foster a safe working environment.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   },
+   {
+    "title": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
+    "summary": "SHRM, LinkedIn, Indeed are joining the White House AI workforce initiative. **AI workforce development** **Recruitment platform collaboration** **Securing future talent**",
+    "takeaway": "Continuously monitor AI-related hiring trends and develop new talent acquisition strategies to enhance competitiveness.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/"
+   }
+  ],
+  "analysis": {
+   "title": "The service-profit chain — from employee satisfaction to customer loyalty and profit",
+   "theory": "The theory posits that **employee satisfaction** leads to customer satisfaction, which in turn drives profitability. Customer loyalty stems from customer satisfaction and service value; value is created by satisfied, loyal, and productive employees, dependent on internal service quality. **Customer satisfaction** is directly linked to employee wellbeing and performance.",
+   "methodology": "Research typically involves surveys, customer data analysis, and **observation of employee-customer interactions**. It analyzes the correlation between employee satisfaction, customer satisfaction, and profitability metrics. **Data analysis** helps identify the links between each stage.",
+   "trend": "Recent research emphasizes the role of employees in digital services and **personalized customer experiences**. There's increased focus on **employee empowerment** and continuous training. The connection between service quality and employee experience is gaining attention.",
+   "practice": "At the store level, check **employee feedback channels** and team-building activities. Evaluate the efficiency of customer service processes and review the effectiveness of **employee training programs**. Observe efforts to improve the employee work environment.",
+   "source": "Heskett, Jones, Loveman, Sasser & Schlesinger, Harvard Business Review",
+   "url": "https://hbr.org/2008/07/putting-the-service-profit-chain-to-work"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제56조 (Extended, night and holiday work)",
+   "summary": "Extended work earns **at least 50% extra** on ordinary wages. Holiday work earns **50% extra up to 8 hours and 100% beyond**, and night work between 10 pm and 6 am earns 50% extra.",
+   "store_link": "Extended hours during sales and holiday shifts all carry premiums. Stores with **many holiday shifts** build up both labor cost and fatigue — consider them for extra headcount.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제56조"
+  }
+ }
+}
