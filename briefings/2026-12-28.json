@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-28",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-28T01:00:52.438Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "What did Printemps NYC staff allegedly tell a man shopping with his mom?",
+    "summary": "Printemps NYC 직원들이 한 남성에게 그의 어머니와 함께 쇼핑하는 것에 대해 어떤 말을 했는지에 대한 의혹이 제기되었습니다.",
+    "takeaway": "고객 서비스 표준을 재검토하고, 직원 교육을 강화하여 고객 응대 시 발생할 수 있는 잠재적 문제를 예방하십시오.",
+    "source": "The Mary Sue",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWUViLWhPaWhvWGFLaEtCRm5pMUhtYUZ6cjZXbmpTc2ZWU1QtdVVWbERpVWdtUlB6dzlvRlJnalpUTEJjYWp2aGpaY25DSUhJMjdBUEpWMmNJZzZSbWM4MmdySjNWV3EtZWgxRjdxajh2Y3NRTldBb0syR0lBUm9lbVlXRHJmQWE5ZXRtN1gwRDgxYzBWSDZMeUtobVBhemJQVXpFaG4xdUZEVG4tYzBVWXNVTUlqNnQyb2FycjJDOHh3QjJPMEo1NFplWG11WmFSYmZWY2ktOUVEYXdMOVNTMVhLZVd1a1pDdVA2V2JsS1d6NW9RdUdGYS1haUdXQlVi?oc=5"
+   },
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "새로운 연구에 따르면 미국 직원 중 괴롭힘을 목격한 비율이 지난 1년 동안 10% 포인트 증가했습니다.",
+    "takeaway": "직장 내 괴롭힘 예방 교육을 강화하고, 신고 채널을 점검하여 안전한 근무 환경을 조성하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   },
+   {
+    "title": "J.C. Penney falls further behind as Q3 sales plummet",
+    "summary": "J.C. Penney의 3분기 매출이 급락했지만, 블랙프라이데이 판매량은 작년보다 높았습니다.",
+    "takeaway": "매출 부진의 원인을 분석하고, 직원들의 성과 향상을 위한 동기 부여 방안을 모색하십시오.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/"
+   }
+  ],
+  "analysis": {
+   "title": "좋은 일자리 전략 — 매장 인력에 투자하는 리테일이 이기는 이유",
+   "theory": "**좋은 일자리 전략**은 소매업체가 직원 투자로 비용 절감과 뛰어난 서비스 모두를 달성할 수 있다는 이론입니다. 직원들에게 안정적인 근무 일정, 충분한 교육, 적절한 인력을 제공하고, 운영을 간소화하며, 교차 훈련을 통해 효율성을 높입니다. **직원을 비용으로만 보는 대신** 자산으로 관리합니다.",
+   "methodology": "연구는 주로 **성공적인 소매업체의 사례 연구**를 통해 진행됩니다. 비용, 서비스 품질, 직원 이직률 등의 데이터를 비교 분석합니다. **데이터는 공개적으로 이용 가능한 정보**와 기업 내부 자료를 통해 수집됩니다.",
+   "trend": "최근 연구는 **디지털 기술과 좋은 일자리 전략의 결합**에 초점을 맞추고 있습니다. 직원 경험 향상과 데이터 기반 의사 결정에 대한 관심이 높아지고 있습니다. **팬데믹 이후** 직원 복지와 안정적인 근무 환경의 중요성이 더욱 강조되고 있습니다.",
+   "practice": "매장에서는 **직원 근무 일정의 안정성**을 확인합니다. **교차 훈련 프로그램의 운영**과 **적정 수준의 인력 배치** 여부를 점검합니다. 직원들의 피드백을 수렴하여 개선점을 파악합니다.",
+   "source": "Zeynep Ton (2012), Harvard Business Review",
+   "url": "https://hbr.org/2012/01/why-good-jobs-are-good-for-retailers"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제60조 (연차 유급휴가)",
+   "summary": "1년간 **80% 이상 출근하면 15일**의 유급휴가를 준다. 근속 1년 미만이면 1개월 개근할 때마다 1일. 3년 이상 근속하면 2년마다 1일씩 늘고 **한도는 25일**이다.",
+   "store_link": "세일·성수기에는 연차가 밀리기 쉽다. Compliance 탭에서 **매장별 연차 사용률**을 분기마다 확인하고 성수기 앞뒤로 사용 계획을 잡는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제60조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "What did Printemps NYC staff allegedly tell a man shopping with his mom?",
+    "summary": "Allegations have surfaced regarding what Printemps NYC staff allegedly told a man shopping with his mother.",
+    "takeaway": "Review customer service standards and reinforce employee training to prevent potential issues in customer interactions.",
+    "source": "The Mary Sue",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWUViLWhPaWhvWGFLaEtCRm5pMUhtYUZ6cjZXbmpTc2ZWU1QtdVVWbERpVWdtUlB6dzlvRlJnalpUTEJjYWp2aGpaY25DSUhJMjdBUEpWMmNJZzZSbWM4MmdySjNWV3EtZWgxRjdxajh2Y3NRTldBb0syR0lBUm9lbVlXRHJmQWE5ZXRtN1gwRDgxYzBWSDZMeUtobVBhemJQVXpFaG4xdUZEVG4tYzBVWXNVTUlqNnQyb2FycjJDOHh3QjJPMEo1NFplWG11WmFSYmZWY2ktOUVEYXdMOVNTMVhLZVd1a1pDdVA2V2JsS1d6NW9RdUdGYS1haUdXQlVi?oc=5"
+   },
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "A new study shows that the percentage of U.S. employees who have witnessed instances of harassment has jumped 10 points in the last year.",
+    "takeaway": "Strengthen workplace harassment prevention training and review reporting channels to foster a safe working environment.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   },
+   {
+    "title": "J.C. Penney falls further behind as Q3 sales plummet",
+    "summary": "J.C. Penney falls further behind as Q3 sales plummet, though the holiday season started strong with higher Black Friday sales compared to last year.",
+    "takeaway": "Analyze the reasons behind the sales decline and explore motivation strategies to improve employee performance.",
+    "source": "Retail Dive",
+    "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/"
+   }
+  ],
+  "analysis": {
+   "title": "The Good Jobs Strategy — why investing in store staff pays off for retailers",
+   "theory": "The Good Jobs Strategy posits that retailers can achieve both low costs and strong service by investing in their store employees. It involves providing stable schedules, adequate training, and sufficient staffing, alongside operational choices like simplification and cross-training. **It views employees as assets**, not just costs to minimize.",
+   "methodology": "Research typically involves **case studies of successful retailers**. Data on costs, service quality, and employee turnover are compared and analyzed. **Data is often sourced from publicly available information** and internal company records.",
+   "trend": "Recent research focuses on **integrating digital technology with the Good Jobs Strategy**. There’s increased interest in enhancing employee experience and data-driven decision-making. **Post-pandemic**, employee well-being and stable work environments are even more emphasized.",
+   "practice": "At the store level, check **the stability of employee schedules**. Verify the **operation of cross-training programs** and **appropriate staffing levels**. Collect employee feedback to identify areas for improvement.",
+   "source": "Zeynep Ton (2012), Harvard Business Review",
+   "url": "https://hbr.org/2012/01/why-good-jobs-are-good-for-retailers"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제60조 (Annual paid leave)",
+   "summary": "An employee who attends **80% or more of the year gets 15 days** of paid leave. Under one year: one day per month of full attendance. After three years, one extra day every two years, **capped at 25 days**.",
+   "store_link": "Leave gets pushed back in peak season. Check **leave usage by store** in the Compliance tab each quarter and plan leave around peak weeks.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제60조"
+  }
+ }
+}
