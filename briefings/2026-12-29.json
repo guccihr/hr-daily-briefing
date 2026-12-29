@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-29",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-29T03:42:00.979Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "summary": "**미국 노동부(DOL)**는 공동 고용 책임 제한 규칙을 최종 확정했습니다. **규정은 이전 행정부의 시도**를 부활시킵니다.",
+    "takeaway": "새로운 고용 책임 제한 규칙이 한국 노동법에 미치는 영향을 확인하고, 관련 교육 자료를 준비하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+   },
+   {
+    "title": "Employers scale food budgets to meet rising attendance",
+    "summary": "Crafty에 따르면, **직원 출석률 증가에도 불구하고** 3분기 평균 직원 1인당 일일 식비는 **$10.85**로 유지되었습니다.",
+    "takeaway": "직원 복지 예산 관행을 검토하고, 식비 지원 정책의 효율성을 평가하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/"
+   },
+   {
+    "title": "Hermès Seeks To Relocate In Greenwich, Renovate Prominent Building That Houses Tiffany & Co.",
+    "summary": "Hermès는 그리니치에서 **이전을 추진**하고, 현재 Tiffany & Co.가 입주한 **눈에 띄는 건물을 개조**할 계획입니다.",
+    "takeaway": "새로운 매장 위치 및 인력 재배치 계획에 대비하여, 잠재적 인력 이동에 대한 지원 방안을 고려하십시오.",
+    "source": "Patch",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQlI5S0FBYnlWRUhVam8xbHhkcGJrZ3F6Yy1TVU44dnZTQTE0YW12UVc0eXg0b185MllScVo0Q25VNkUzSHNkLWhMNWxScXBqcXZoNFlGUTRhdV84cjd5cXRWcE5Ra3dSYkNzeVpaci0wZkEyVHFsZDFpaFhaRnROMHdrX09BM1BvQzZwQnJJejRlbTZDSFJJa004RGpWcjBKb1ZVc05RdTZaRFc0Q3NXQzdTSVdwQUXSAdcBQVVfeXFMUGlzUWwwZXpOdW5KVEVwZnFNdXBmbE5DTkFDeHRZbUktRTJMT1ZOZjlHSWNsejVKdmNkeGs2M01KWU5IdjI5ckVCcDg2Y0E1YllhcGpuQV91d3RRWWFUWFRncU1SYjdVODBGTEtwUzl6MVBBMlc2MS15eVcwQnFrTDdaaEh0enhLS2FJSEhZanpSMW9sT2wyd053RFRJblBOLXB0b3V5cnZoMkF1bkt6T3hNVmpaZGNmQVhwNmM0ZkxwZWdHZl85a1d6MHNsaUpRT2YtQlRLM28?oc=5"
+   }
+  ],
+  "analysis": {
+   "title": "심리적 안전감 — 말해도 괜찮다는 믿음이 팀 학습을 만든다",
+   "theory": "심리적 안전은 팀 구성원들이 **실수를 하거나 의견을 제시해도 처벌받지 않을 것**이라는 믿음입니다. 이는 팀 학습 행동을 촉진하며, 궁극적으로 팀 성과 향상에 기여합니다. **상호 존중과 신뢰**가 핵심 요소입니다.",
+   "methodology": "심리적 안전은 주로 설문조사로 측정됩니다. **팀원들이 솔직하게 이야기하는 분위기**에 대한 질문을 통해 평가합니다. 연구에서는 팀 성과와 학습 행동 간의 관계를 분석하여 심리적 안전의 효과를 검증합니다.",
+   "trend": "최근 연구는 심리적 안전이 **다양한 팀 구성**과 **변화하는 환경**에서 어떻게 작용하는지 탐구합니다. 리더십 스타일과 심리적 안전 간의 관계에 대한 관심도 높아지고 있습니다. **포용적인 리더십**이 심리적 안전을 증진하는 데 중요합니다.",
+   "practice": "매장에서는 팀원들이 **자유롭게 질문하고 피드백을 주고받는지** 관찰합니다. **실수에 대한 낙인**이 없는지, 그리고 **새로운 아이디어를 환영하는 분위기**가 조성되었는지 확인합니다. 팀 회의에서 다양한 의견을 수렴하고 존중하는 모습을 확인합니다.",
+   "source": "Edmondson (1999), Administrative Science Quarterly 44(2)",
+   "url": "https://doi.org/10.2307/2666999"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제61조 (연차 유급휴가의 사용 촉진)",
+   "summary": "사용자가 정해진 시기에 **남은 연차 일수를 서면으로 알리고 사용 시기를 정하도록 촉구**했는데도 근로자가 쓰지 않으면, 사용하지 않은 휴가에 대한 **보상 의무가 없다**. 절차를 지키지 않으면 보상 의무가 남는다.",
+   "store_link": "사용 촉진은 **기한과 서면 통지**가 핵심이다. Compliance 탭의 사용 촉진 대상자 수를 보고, 통지 시기를 놓치지 않게 일정에 넣는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제61조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "summary": "The **US Department of Labor (DOL)** finalized a rule restricting joint employment liability. The rule **revives a previous administration’s effort**.",
+    "takeaway": "Review the implications of the new rule on joint employment liability and prepare relevant training materials for your stores.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+   },
+   {
+    "title": "Employers scale food budgets to meet rising attendance",
+    "summary": "According to Crafty, the average **employee food investment per day remained at $10.85** in the third quarter, **even as attendance climbed**.",
+    "takeaway": "Review employee welfare budget practices and evaluate the efficiency of your food support policies.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/"
+   },
+   {
+    "title": "Hermès Seeks To Relocate In Greenwich, Renovate Prominent Building That Houses Tiffany & Co.",
+    "summary": "Hermès is **seeking to relocate in Greenwich** and plans to **renovate a prominent building** that currently houses Tiffany & Co.",
+    "takeaway": "Prepare for potential employee transitions and consider support options in anticipation of new store locations and workforce relocation plans.",
+    "source": "Patch",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQlI5S0FBYnlWRUhVam8xbHhkcGJrZ3F6Yy1TVU44dnZTQTE0YW12UVc0eXg0b185MllScVo0Q25VNkUzSHNkLWhMNWxScXBqcXZoNFlGUTRhdV84cjd5cXRWcE5Ra3dSYkNzeVpaci0wZkEyVHFsZDFpaFhaRnROMHdrX09BM1BvQzZwQnJJejRlbTZDSFJJa004RGpWcjBKb1ZVc05RdTZaRFc0Q3NXQzdTSVdwQUXSAdcBQVVfeXFMUGlzUWwwZXpOdW5KVEVwZnFNdXBmbE5DTkFDeHRZbUktRTJMT1ZOZjlHSWNsejVKdmNkeGs2M01KWU5IdjI5ckVCcDg2Y0E1YllhcGpuQV91d3RRWWFUWFRncU1SYjdVODBGTEtwUzl6MVBBMlc2MS15eVcwQnFrTDdaaEh0enhLS2FJSEhZanpSMW9sT2wyd053RFRJblBOLXB0b3V5cnZoMkF1bkt6T3hNVmpaZGNmQVhwNmM0ZkxwZWdHZl85a1d6MHNsaUpRT2YtQlRLM28?oc=5"
+   }
+  ],
+  "analysis": {
+   "title": "Psychological safety — the shared belief that it is safe to speak up",
+   "theory": "Psychological safety is the shared belief that team members can **take interpersonal risks without fear of negative consequences**. It fosters learning behaviors and ultimately improves team performance. **Mutual respect and trust** are essential.",
+   "methodology": "Psychological safety is primarily measured through surveys. **Questions assess the perception of openness and honesty** within a team. Research examines the relationship between team performance, learning behaviors, and psychological safety.",
+   "trend": "Recent research explores how psychological safety operates in **diverse teams** and **dynamic environments**. There's increased interest in the link between leadership styles and psychological safety. **Inclusive leadership** is crucial for fostering psychological safety.",
+   "practice": "At the store level, observe whether team members **feel comfortable asking questions and giving feedback**. Check if there's **a lack of stigma around mistakes** and if **new ideas are welcomed**. Observe team meetings to ensure diverse opinions are heard and respected.",
+   "source": "Edmondson (1999), Administrative Science Quarterly 44(2)",
+   "url": "https://doi.org/10.2307/2666999"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제61조 (Encouraging use of annual leave)",
+   "summary": "If the employer **notifies remaining leave in writing and urges the employee to schedule it** at the set times, and the employee still does not use it, the employer **owes no payout** for the unused days. Skip the procedure and the payout duty remains.",
+   "store_link": "The procedure turns on **deadlines and written notice**. Use the count of staff needing a reminder in the Compliance tab and put the notice dates on the calendar.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제61조"
+  }
+ }
+}
