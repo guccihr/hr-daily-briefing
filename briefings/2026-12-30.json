@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-30",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-30T01:54:58.369Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "summary": "최근 미국 노동부(DOL)는 공동고용 책임 제한 규칙을 최종 확정했습니다. 이는 이전 행정부의 시도와 유사합니다.",
+    "takeaway": "**고용 계약 조건** 및 **하도급 관계**에 대한 법적 변화를 면밀히 검토하여 잠재적 영향을 평가하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+   },
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "새로운 연구에 따르면 미국 직원 중 괴롭힘을 목격한 비율이 지난 1년 동안 10%포인트 증가했습니다.",
+    "takeaway": "**직원 안전** 및 **괴롭힘 방지 교육** 프로그램을 강화하고, 신고 채널을 점검하여 효과적인 운영을 확인하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   },
+   {
+    "title": "Employers scale food budgets to meet rising attendance",
+    "summary": "Crafty에 따르면 3분기 직원 출근율이 증가했음에도 불구하고, 직원 1인당 평균 일일 식비는 10.85달러로 유지되었습니다.",
+    "takeaway": "**식비 지원** 정책의 효율성을 재평가하고, 직원 만족도에 미치는 영향을 모니터링하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/"
+   }
+  ],
+  "analysis": {
+   "title": "이직과 성과 — 이직률은 조직 성과를 얼마나 깎는가",
+   "theory": "직원 이직은 기업 성과에 부정적인 영향을 미칩니다. **이직률이 높을수록** 기업의 전반적인 성과가 낮아지는 경향이 있습니다. 하지만, 산업 종류, 이직 유형, 성과 측정 방식에 따라 그 영향력은 달라질 수 있습니다.",
+   "methodology": "연구자들은 **대규모 데이터 분석(메타 분석)**을 통해 이직과 성과의 관계를 파악합니다. 다양한 연구 결과를 종합하여 **전반적인 추세**를 확인하고, 어떤 요인이 관계에 영향을 미치는지 분석합니다.  개별 연구 결과가 아닌, 여러 연구 결과를 함께 분석합니다.",
+   "trend": "최근 연구는 이직의 원인과 **이직이 기업에 미치는 영향**에 더욱 집중하고 있습니다.  단순히 이직률 감소뿐 아니라, **고성과자 유출**과 같은 특정 유형의 이직에 대한 관심이 높아지고 있습니다.  이직 경험이 남은 직원들에게 미치는 영향도 연구되고 있습니다.",
+   "practice": "매장에서는 **이직률 변화 추이**를 꾸준히 확인해야 합니다.  **주요 인력의 이직**이 발생하는 경우, 그 원인을 파악하고 개선 방안을 모색해야 합니다.  직원 만족도 조사를 통해 이직 가능성을 미리 파악하는 것이 중요합니다.",
+   "source": "Hancock, Allen, Bosco, McDaniel & Pierce (2013), Journal of Management 39(3)",
+   "url": "https://doi.org/10.1177/0149206311424943"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제17조 (근로조건의 명시)",
+   "summary": "근로계약을 맺을 때 **임금, 소정근로시간, 휴일, 연차 유급휴가** 등을 명시해야 한다. 임금의 구성항목·계산방법·지급방법과 근로시간·휴일·연차는 **서면으로 적어 근로자에게 교부**해야 한다.",
+   "store_link": "계약직·파트타임 채용이 잦은 매장일수록 빠뜨리기 쉽다. **입사 첫날 서면 교부 여부**를 온보딩 30일 점검 항목에 넣는다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제17조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "summary": "The U.S. Department of Labor (DOL) has finalized a rule restricting joint employment liability, reviving a previous administration's effort.",
+    "takeaway": "**Review employment contracts** and **subcontractor relationships** to assess potential impacts from this legal change.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+   },
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "A new study shows the percentage of U.S. employees who have witnessed harassment has jumped 10 points in the last year.",
+    "takeaway": "Strengthen **employee safety** and **anti-harassment training** programs, and review reporting channels for effective operation.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   },
+   {
+    "title": "Employers scale food budgets to meet rising attendance",
+    "summary": "Despite rising attendance, the average food investment per employee per day remained steady at $10.85 in the third quarter, according to Crafty.",
+    "takeaway": "Re-evaluate the efficiency of **food assistance** policies and monitor their impact on employee satisfaction.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/"
+   }
+  ],
+  "analysis": {
+   "title": "Turnover and performance — how much employee turnover costs firm performance",
+   "theory": "Employee turnover negatively impacts firm performance. **Higher turnover rates** generally correlate with lower overall firm performance. However, the strength of this relationship varies based on industry, type of turnover, and performance measure.",
+   "methodology": "Researchers use **meta-analysis (large-scale data analysis)** to examine the relationship between turnover and performance. This involves **synthesizing results** from multiple studies to identify overall trends and factors influencing the relationship. It analyzes multiple studies, not just individual results.",
+   "trend": "Recent research focuses more on the causes of turnover and **its impact on firms**. There's increased attention on specific types of turnover, such as **the loss of high-performing employees**. The impact on remaining employees who have witnessed turnover is also being studied.",
+   "practice": "At the store level, consistently monitor **turnover rate trends**. When **key personnel leave**, investigate the reasons and seek improvements. Regularly conduct employee satisfaction surveys to proactively identify potential turnover risks.",
+   "source": "Hancock, Allen, Bosco, McDaniel & Pierce (2013), Journal of Management 39(3)",
+   "url": "https://doi.org/10.1177/0149206311424943"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제17조 (Stating working conditions)",
+   "summary": "When making an employment contract, the employer must state **wages, contractual working hours, holidays and annual paid leave**. Wage components, calculation and payment method, plus hours, holidays and leave, must be **given to the employee in writing**.",
+   "store_link": "Stores that often hire fixed-term and part-time staff are most likely to miss this. Add **written terms handed over on day one** to the 30-day onboarding check.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제17조"
+  }
+ }
+}
