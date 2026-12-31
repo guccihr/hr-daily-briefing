@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-31",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2026-12-31T01:44:27.454Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Kering CEO Apologizes For Saying Gucci’s Biggest Spenders Were Milked ‘Like Cows’",
+    "summary": "구찌 CEO는 최고 고객이 '소'처럼 착취당한다고 발언하여 홍보에 어려움을 겪고 있습니다.",
+    "takeaway": "고객 서비스 직원은 고객 응대 시 주의를 기울여야 합니다.",
+    "source": "HuffPost",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkhSYi1JbFdWcWxia1FHOC05dFRuTkc3aThfZV9VSXUzd05CUWJVbllpUThzZjB0U3VTMmFYSmt6V1NKVy1UdWpoaTQ5UVpRdWtOcTkxejJGNmwxR3EzRmZxQzF4N0dVQ2dXNVhZS3ludURZWUFrYlp0ZUlVUUcycktrS0xYSHZKdmVYaXhId9IBlAFBVV95cUxPajB1NXJlRk5ZcjhSekx1Z296OS0tcnNyLWItR3NMUkJqT1M1YXJpaG4zMzU0MmZ1NEpjYmVHNm5GN2RmQ0wwNkU5c3hWb0pNWTh2OUlMSFVSTFJiNUpqdlpHSFRwVV9xbGhZeGQ2S2FhbmxjbTNGcHJpa29wTU1SY0hxc3JEWWUtYm1ELWZtVE9mNnEx?oc=5"
+   },
+   {
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "summary": "미국 노동부가 공동 고용 책임 제한 규칙을 최종 확정했습니다.",
+    "takeaway": "새로운 고용 규칙에 대한 직원 교육을 준비해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+   },
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "직장 내 폭력 발생률이 증가했습니다. 미국 직원 중 괴롭힘을 목격한 비율이 지난 1년 동안 10% 포인트 증가했습니다.",
+    "takeaway": "직원 안전 및 보안 프로토콜을 강화하고, 신고 채널을 점검해야 합니다.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   }
+  ],
+  "analysis": {
+   "title": "감정 노동 — 표면 행위와 내면 행위",
+   "theory": "감정 노동은 직무의 일부로 감정을 조절해야 하는 상황을 의미합니다. **고객 응대 규칙**에 맞춰 긍정적인 감정을 보이도록 요구받는 경우가 많습니다. 표면 연기(감정 표현을 억지로 모방)와 진정한 연기(내면의 감정을 변화시키려 노력)는 결과가 다릅니다.",
+   "methodology": "연구에서는 주로 설문조사를 통해 감정 노동 경험을 측정합니다. **표면 연기 및 진정한 연기 정도**를 묻는 질문과 함께, 직무 스트레스, 소진, 서비스 품질에 대한 평가를 함께 합니다.  개인의 일기나 인터뷰를 통해 심층적인 분석을 하기도 합니다.",
+   "trend": "최근 연구는 감정 노동의 **개인차**에 주목하고 있습니다.  개인의 성격, 직무 특성, 사회적 지지 등이 감정 노동의 영향에 미치는 요인을 분석합니다.  또한, **긍정적 감정 조절**의 중요성이 강조되고 있습니다.",
+   "practice": "매장에서는 고객 응대 시 **표정 및 태도**를 관찰합니다.  직원들의 **피로 징후**를 파악하고, 휴식 시간 보장 및 스트레스 해소 프로그램을 제공하는지 확인합니다.  개별 직원의 감정 상태를 평가하는 것은 지양해야 합니다.",
+   "source": "Grandey (2000), Journal of Occupational Health Psychology 5(1)",
+   "url": "https://doi.org/10.1037/1076-8998.5.1.95"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제26조 (해고의 예고)",
+   "summary": "근로자를 해고하려면 **적어도 30일 전에 예고**해야 한다. 예고하지 않으면 **30일분 이상의 통상임금**을 지급해야 한다. 계속 근로한 기간이 **3개월 미만**인 경우 등은 예외다.",
+   "store_link": "수습 종료 시점의 계약 해지가 대표적인 분쟁 지점이다. Compliance 탭의 **수습 종료 예정자 목록**을 보고 판단과 통지를 미리 준비한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제26조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Kering CEO Apologizes For Saying Gucci’s Biggest Spenders Were Milked ‘Like Cows’",
+    "summary": "The Kering CEO apologized for saying Gucci’s top customers were ‘milked like cows,’ creating a PR disaster.",
+    "takeaway": "Client advisors should be mindful of customer interactions and perception.",
+    "source": "HuffPost",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkhSYi1JbFdWcWxia1FHOC05dFRuTkc3aThfZV9VSXUzd05CUWJVbllpUThzZjB0U3VTMmFYSmt6V1NKVy1UdWpoaTQ5UVpRdWtOcTkxejJGNmwxR3EzRmZxQzF4N0dVQ2dXNVhZS3ludURZWUFrYlp0ZUlVUUcycktrS0xYSHZKdmVYaXhId9IBlAFBVV95cUxPajB1NXJlRk5ZcjhSekx1Z296OS0tcnNyLWItR3NMUkJqT1M1YXJpaG4zMzU0MmZ1NEpjYmVHNm5GN2RmQ0wwNkU5c3hWb0pNWTh2OUlMSFVSTFJiNUpqdlpHSFRwVV9xbGhZeGQ2S2FhbmxjbTNGcHJpa29wTU1SY0hxc3JEWWUtYm1ELWZtVE9mNnEx?oc=5"
+   },
+   {
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "summary": "The DOL finalized a rule restricting joint employment liability.",
+    "takeaway": "Prepare for employee training on the new employment rules.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+   },
+   {
+    "title": "Workplace violence is on the rise, report shows",
+    "summary": "Workplace violence is on the rise; harassment witnessed by U.S. employees jumped 10 points in the last year.",
+    "takeaway": "Reinforce employee safety and security protocols, and review reporting channels.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workplace-violence-is-on-the-rise/886645/"
+   }
+  ],
+  "analysis": {
+   "title": "Emotional labor — surface acting and deep acting",
+   "theory": "Emotional labor refers to the regulation of emotions as part of a job. Service employees often face requirements to display positive emotions, adhering to **display rules for customer interactions**. Surface acting (faking expressions) and deep acting (attempting to genuinely change felt emotions) have different outcomes.",
+   "methodology": "Research typically uses surveys to measure emotional labor experiences. Questions assess the **degree of surface acting and deep acting**, alongside evaluations of job stress, burnout, and service quality.  In-depth analysis can also involve personal diaries or interviews.",
+   "trend": "Recent research focuses on **individual differences** in emotional labor. It analyzes how personality, job characteristics, and social support influence the impact of emotional labor.  There's also increased emphasis on **positive emotion regulation**.",
+   "practice": "At stores, observe **facial expressions and demeanor** during customer interactions.  Check for signs of **employee fatigue** and whether adequate rest breaks and stress-reduction programs are provided.  Avoid evaluating individual employee emotional states.",
+   "source": "Grandey (2000), Journal of Occupational Health Psychology 5(1)",
+   "url": "https://doi.org/10.1037/1076-8998.5.1.95"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제26조 (Advance notice of dismissal)",
+   "summary": "Dismissal requires **at least 30 days' advance notice**. Without it, the employer must pay **at least 30 days of ordinary wages**. Exceptions include employees with **less than three months** of continuous service.",
+   "store_link": "Ending a contract at the close of probation is a classic dispute point. Use the **probation-ending list** in the Compliance tab to prepare the decision and notice in advance.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제26조"
+  }
+ }
+}
