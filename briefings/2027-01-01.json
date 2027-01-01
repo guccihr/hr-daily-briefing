@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-01",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2027-01-01T01:59:26.049Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "A video shows Luca de Meo, CEO of Kering, speaking at an internal meeting at Gucci earlier this month. He called the brand’s top clients “crazy people” and said, “So it’s always those same 20 or 30 people whom you know, whom you milk like cows, right?”",
+    "summary": "구찌 CEO는 내부 회의에서 주요 고객을 “미친 사람들”이라고 칭하며, 마치 소를 젖어 짜듯이 관리한다고 언급했습니다.",
+    "takeaway": "매장 내 고객 응대 방식 및 고객 데이터 활용에 대한 윤리적 검토를 진행하고, 고객 불만 발생 시 신속하게 대응할 수 있도록 프로세스를 점검하십시오.",
+    "source": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLTVBVlZpMjNjYjEwS2ZUMWRqYndIc0cwemVseGRPS3RXZ2Y2cnZaeHphdENSNElnbjlIMHVWNG5za0JSdE5kLXZsS0hpZW1PUGpxZ2Voc01BUXJLSGJsUXNmcmpjVlhXRzNXU1pBc0hGSG5sQ0ZzZkg1dkt5TXlUS0FPd2VuMVRDeFZrRUNDSm5pdm1TUjg3eWd4X2FLN2VQb3pWeE5kNlN3YmNNck4zZjEtLW9zTnlLREZkekR2YVphRmtURmtfNEQySDlpRkF5RWl1RzltWHdiY25S?oc=5"
+   },
+   {
+    "title": "ICIMS has been down for weeks. What should HR do now?",
+    "summary": "ICIMS 채용 도구 시스템이 보안 문제로 인해 몇 주 동안 다운되었습니다. **채용 프로세스에 차질이 발생했습니다.** **대체 채용 시스템을 준비해야 합니다.**",
+    "takeaway": "ICIMS 시스템 복구 상황을 지속적으로 확인하고, 채용 프로세스 중단에 대비하여 대체 채용 시스템 또는 수동 프로세스 운영 계획을 수립하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/"
+   },
+   {
+    "title": "7 state and local updates to know from 2026",
+    "summary": "2026년 각 주 및 지방 정부의 정책 변경 시도가 있었으며, 일부는 성공하지 못했지만, 정책 방향을 시사합니다. **정책 변화에 대한 지속적인 모니터링이 필요합니다.** **노동 관련 법규 준수 여부를 확인하십시오.**",
+    "takeaway": "각 지역별 노동 관련 법규 변경 사항을 지속적으로 모니터링하고, 새로운 규정에 맞춰 직원 교육 및 정책을 업데이트하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/"
+   }
+  ],
+  "analysis": {
+   "title": "현실적 직무 소개(RJP) — 채용 때 좋은 점만 말하지 않기",
+   "theory": "**현실적인 직무 예고**는 채용 과정에서 지원자에게 직무의 긍정적인 측면뿐 아니라 어려운 부분까지 솔직하게 보여주는 것을 의미합니다. 이를 통해 지원자는 실제 직무에 대한 **더 정확한 기대를 갖게 되며**, 입사 후 실망감을 줄일 수 있습니다. 결과적으로 조기 이직률을 낮추는 데 도움이 될 수 있습니다.",
+   "methodology": "연구에서는 주로 실험이나 설문 조사를 통해 **직무 예고의 효과를 측정**합니다. 지원자들에게 직무에 대한 정보를 제공하고, 그 후 실제 직무 경험과 비교하여 **기대치의 정확성**과 **이직 의도**를 평가합니다. 다양한 매체(면담, 비디오, 서면)를 통해 정보를 전달하고 그 효과를 비교하기도 합니다.",
+   "trend": "초기 연구는 직무 예고의 효과를 강조했지만, 최근 연구는 **정보 제공 시점**과 **정보 전달 방식**이 중요함을 밝혀냈습니다. 또한, **지원자의 성격**과 직무 특성에 따라 효과가 달라질 수 있다는 점에 대한 연구가 진행되고 있습니다. 디지털 채널을 활용한 직무 예고 방식이 주목받고 있습니다.",
+   "practice": "매장에서는 채용 과정에서 신입 직원에게 **직무의 어려움 (예: 고객 응대, 재고 관리)**을 명확하게 설명해야 합니다. 기존 직원들과의 **멘토링 프로그램**을 통해 실제 업무 환경을 경험하게 하는 것도 좋은 방법입니다. **정기적인 피드백**을 통해 신입 직원의 기대와 현실 간의 차이를 확인하고 조정해야 합니다.",
+   "source": "Phillips (1998), Academy of Management Journal 41(6)",
+   "url": "https://doi.org/10.5465/256964"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제76조의2 (직장 내 괴롭힘의 금지)",
+   "summary": "사용자나 근로자는 **직장에서의 지위나 관계의 우위**를 이용해, 업무상 적정 범위를 넘어 다른 근로자에게 **신체적·정신적 고통을 주거나 근무환경을 악화**시켜서는 안 된다.",
+   "store_link": "소규모 매장은 관계가 닫혀 있어 문제가 드러나기 어렵다. **eNPS·펄스가 급락한 매장**은 리더십 신호로 보고 SM 면담과 익명 채널을 점검한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제76조의2"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "A video shows Luca de Meo, CEO of Kering, speaking at an internal meeting at Gucci earlier this month. He called the brand’s top clients “crazy people” and said, “So it’s always those same 20 or 30 people whom you know, whom you milk like cows, right?”",
+    "summary": "The Gucci CEO referred to top clients as “crazy people” and stated they were managed like milking cows in an internal meeting.",
+    "takeaway": "Review customer interaction protocols and data usage ethics within stores, and ensure a swift response process for customer complaints.",
+    "source": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLTVBVlZpMjNjYjEwS2ZUMWRqYndIc0cwemVseGRPS3RXZ2Y2cnZaeHphdENSNElnbjlIMHVWNG5za0JSdE5kLXZsS0hpZW1PUGpxZ2Voc01BUXJLSGJsUXNmcmpjVlhXRzNXU1pBc0hGSG5sQ0ZzZkg1dkt5TXlUS0FPd2VuMVRDeFZrRUNDSm5pdm1TUjg3eWd4X2FLN2VQb3pWeE5kNlN3YmNNck4zZjEtLW9zTnlLREZkekR2YVphRmtURmtfNEQySDlpRkF5RWl1RzltWHdiY25S?oc=5"
+   },
+   {
+    "title": "ICIMS has been down for weeks. What should HR do now?",
+    "summary": "The ICIMS talent acquisition tool suite has been down for weeks due to a security incident. **Recruitment processes are disrupted.** **Prepare an alternative recruitment system.**",
+    "takeaway": "Continuously monitor ICIMS recovery status and establish a plan for alternative recruitment systems or manual processes to mitigate disruption.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/"
+   },
+   {
+    "title": "7 state and local updates to know from 2026",
+    "summary": "Several state and local policy changes were attempted in 2026, some unsuccessful, but reflecting evolving directions. **Continuous monitoring of policy changes is necessary.** **Verify compliance with labor laws.**",
+    "takeaway": "Continuously monitor local labor law changes and update employee training and policies accordingly.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/"
+   }
+  ],
+  "analysis": {
+   "title": "Realistic job previews — telling candidates the hard parts too",
+   "theory": "**Realistic job previews** involve showing candidates both the positive and challenging aspects of a job. This helps candidates form **more accurate expectations** about the role and reduces potential disappointment later. Ultimately, it can contribute to **lower early turnover**.",
+   "methodology": "Research typically uses experiments or surveys to measure the impact of job previews. Candidates are provided with job information and then their **expectations are compared** to their actual job experiences. **Accuracy of expectations** and **turnover intentions** are assessed. Studies also compare the effectiveness of different delivery methods (interviews, videos, written materials).",
+   "trend": "While early research highlighted the benefits of job previews, recent studies emphasize the importance of **timing** and **delivery method**. Research also explores how **candidate personality** and job characteristics influence the effectiveness. Digital channels for job previews are gaining attention.",
+   "practice": "In stores, clearly communicate the **challenges of the role** (e.g., customer interactions, inventory management) during the hiring process. Implement **mentoring programs** with existing employees to provide real-world experience. Use **regular feedback** to address any discrepancies between expectations and reality.",
+   "source": "Phillips (1998), Academy of Management Journal 41(6)",
+   "url": "https://doi.org/10.5465/256964"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제76조의2 (Prohibition of workplace harassment)",
+   "summary": "No employer or employee may use **superiority of position or relationship** at work to cause another employee **physical or mental suffering, or worsen the work environment**, beyond what the job properly requires.",
+   "store_link": "Small stores are closed circles where problems stay hidden. Treat a store with a **sharp drop in eNPS or pulse** as a leadership signal: talk to the store manager and check the anonymous channel.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제76조의2"
+  }
+ }
+}
