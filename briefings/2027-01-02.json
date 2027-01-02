@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-02",
+ "generated": {
+  "model": "gemma3:12b (GitHub Actions)",
+  "at": "2027-01-02T02:03:18.610Z"
+ },
+ "ko": {
+  "news": [
+   {
+    "title": "Some Gucci VICs Boycott Brand as Kering Backs De Meo",
+    "summary": "구찌 VIP 고객들이 Kering의 De Meo 지지 결정에 반발하여 브랜드 보이콧을 하고 있습니다.",
+    "takeaway": "매장 내 VIP 고객들의 불만을 파악하고, 브랜드 이미지에 미치는 영향을 모니터링하십시오.",
+    "source": "The Business of Fashion",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEtFa2Q0Vzk3ZVE1NzVZM2xZTGFqRDJKTFpqb1Q0Z3RUUFV6YjZreWNpdE1kMjlucEFncnhjUUd1c0F2OUhhLWttYWpJY3E3eXg5WFBxbnBXQmFWcGZOMW14eG92MFM5MmlKOUVCWHIyR1RPMVlhbGxSWEtRYUEtM1pTNjdqTk92SDRTQWd5WjhKbUdmVHR1R2RwLUY2Sk9OWWtnQV93?oc=5"
+   },
+   {
+    "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
+    "summary": "Kering CEO는 주요 고객을 '소'처럼 착취한다는 발언으로 사과했습니다.",
+    "takeaway": "직원들에게 고객 존중의 중요성을 강조하고, 고객 서비스 교육을 강화하여 브랜드 이미지를 보호하십시오.",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2FkczJFUXVSbjFSbVAtTEdzS3ExWFJZQ3pkRFdBSzBJZ0REWk1vbWNsRlRmME1yV2laVktmcEpUMlpqQjBpLVk0NzViOFBrMXgxS0FFRENxd09pOE5LRllMbTl6U2NmQVpidzBTQXJ3SlN5VVgwYUg2cmYyTkRXRldaR3AyOVVZbnpXbmdIb1ZnNGR6a1lXR3pzemh1bDFuaGRwcWZ0SzdDSFHSAbABQVVfeXFMTmtWVUpsQk9lQURFV3NyMTZCZGw0N0lXbTRJcWRnSjVlcXJxR0NCNXVWREVJdEk3d2FkM0FnalpSU2tLUjFEeHgwZlFZN2Y5N3FwYjFMLTFDb3FZSTR4R1M5RTJXLXVjeWZSb0VJaWZrcmlnbGRmbndiR1dhRUZqTWgwaTR0eFgtNjFNYm1VWlczTGRZN0ROU2ZIb1VZMGZ4eUdSMTF0SlJaRjkxQndEYUU?oc=5"
+   },
+   {
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "summary": "노동부(DOL)는 공동 고용 책임 제한 규칙을 최종 확정했습니다. **공동 고용 책임 제한** **법률 준수** **계약 검토**",
+    "takeaway": "공동 고용 계약과 관련된 잠재적 위험을 평가하고, 관련 법률 준수를 확인하십시오.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+   }
+  ],
+  "analysis": {
+   "title": "직무 요구–자원 모형(JD-R) — 번아웃과 몰입을 한 틀로 보기",
+   "theory": "**직무 요구-자원(JD-R) 이론**은 직무의 특징을 요구(스트레스, 감정 노동)와 자원(자율성, 지원)으로 나눕니다. 요구는 소진을, 자원은 몰입을 유발하며, 자원은 높은 요구를 완화합니다. **이론은 소진과 몰입의 연결고리**를 설명합니다.",
+   "methodology": "연구에서는 **설문조사**를 통해 직무 요구와 자원을 측정합니다. **다차원 척도**를 사용하여 각 요소를 평가하고, 소진 및 몰입 수준을 함께 측정합니다.  **통계 분석**을 통해 요구와 자원 간의 관계를 파악합니다.",
+   "trend": "최근 연구는 **개인의 특성**과 직무 요구-자원 관계의 상호작용에 주목합니다. **문화적 맥락**이 직무 요구-자원의 영향에 미치는 영향도 연구되고 있습니다. **긍정 심리학**의 관점에서 몰입 증진 방안에 대한 연구가 활발합니다.",
+   "practice": "매장에서는 **직원들의 업무량**과 **지원 체계**를 점검해야 합니다. **피드백 제공**과 **성장 기회**를 확인하여 직원들의 자원을 강화해야 합니다. **불균형**을 파악하고 개선하기 위한 노력이 필요합니다.",
+   "source": "Bakker & Demerouti (2007), Journal of Managerial Psychology 22(3)",
+   "url": "https://doi.org/10.1108/02683940710733115"
+  },
+  "law": {
+   "statute": "근로기준법",
+   "article": "제50조 (근로시간)",
+   "summary": "근로시간은 휴게시간을 빼고 **1주 40시간, 1일 8시간**을 넘을 수 없다. 작업을 위해 사용자의 지휘·감독 아래 있는 **대기시간도 근로시간**으로 본다.",
+   "store_link": "오픈 준비, 마감 정산, 재고 조사로 남는 시간도 근로시간이다. 매장 근무표에 **오픈·마감 준비 시간이 들어가 있는지** 확인한다.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+  }
+ },
+ "en": {
+  "news": [
+   {
+    "title": "Some Gucci VICs Boycott Brand as Kering Backs De Meo",
+    "summary": "Some Gucci VIP customers are boycotting the brand due to Kering’s support of De Meo.",
+    "takeaway": "Monitor VIP customer dissatisfaction within stores and assess the impact on brand image.",
+    "source": "The Business of Fashion",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEtFa2Q0Vzk3ZVE1NzVZM2xZTGFqRDJKTFpqb1Q0Z3RUUFV6YjZreWNpdE1kMjlucEFncnhjUUd1c0F2OUhhLWttYWpJY3E3eXg5WFBxbnBXQmFWcGZOMW14eG92MFM5MmlKOUVCWHIyR1RPMVlhbGxSWEtRYUEtM1pTNjdqTk92SDRTQWd5WjhKbUdmVHR1R2RwLUY2Sk9OWWtnQV93?oc=5"
+   },
+   {
+    "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
+    "summary": "The Kering CEO apologized for comments suggesting top customers were 'milked like cows'.",
+    "takeaway": "Emphasize the importance of customer respect to employees and strengthen customer service training to protect brand image.",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2FkczJFUXVSbjFSbVAtTEdzS3ExWFJZQ3pkRFdBSzBJZ0REWk1vbWNsRlRmME1yV2laVktmcEpUMlpqQjBpLVk0NzViOFBrMXgxS0FFRENxd09pOE5LRllMbTl6U2NmQVpidzBTQXJ3SlN5VVgwYUg2cmYyTkRXRldaR3AyOVVZbnpXbmdIb1ZnNGR6a1lXR3pzemh1bDFuaGRwcWZ0SzdDSFHSAbABQVVfeXFMTmtWVUpsQk9lQURFV3NyMTZCZGw0N0lXbTRJcWRnSjVlcXJxR0NCNXVWREVJdEk3d2FkM0FnalpSU2tLUjFEeHgwZlFZN2Y5N3FwYjFMLTFDb3FZSTR4R1M5RTJXLXVjeWZSb0VJaWZrcmlnbGRmbndiR1dhRUZqTWgwaTR0eFgtNjFNYm1VWlczTGRZN0ROU2ZIb1VZMGZ4eUdSMTF0SlJaRjkxQndEYUU?oc=5"
+   },
+   {
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "summary": "The DOL finalized a rule restricting joint employment liability. **Joint employment liability restriction** **Legal compliance** **Contract review**",
+    "takeaway": "Assess potential risks related to joint employment contracts and ensure compliance with relevant laws.",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+   }
+  ],
+  "analysis": {
+   "title": "Job Demands–Resources (JD-R) — one frame for burnout and engagement",
+   "theory": "The Job Demands–Resources (JD-R) theory divides job characteristics into demands (stress, emotional labor) and resources (autonomy, support). Demands drive exhaustion, resources drive engagement, and resources buffer high demands. **JD-R explains the link between burnout and engagement.**",
+   "methodology": "Research uses **surveys** to measure job demands and resources. **Multi-dimensional scales** assess each factor, alongside burnout and engagement levels. **Statistical analysis** examines the relationships between demands, resources, and outcomes.",
+   "trend": "Recent research focuses on the interaction between **individual characteristics** and the job demands–resources relationship. The impact of **cultural context** is also being explored. There's increased research on promoting engagement through a **positive psychology** lens.",
+   "practice": "At the store level, check **workload levels** and **support systems**. Ensure **feedback delivery** and **growth opportunities** are available to strengthen resources. Identify and address any **imbalances**.",
+   "source": "Bakker & Demerouti (2007), Journal of Managerial Psychology 22(3)",
+   "url": "https://doi.org/10.1108/02683940710733115"
+  },
+  "law": {
+   "statute": "근로기준법 (Labor Standards Act)",
+   "article": "제50조 (Working hours)",
+   "summary": "Working hours, excluding breaks, may not exceed **40 hours a week and 8 hours a day**. **Waiting time** under the employer's direction counts as working hours.",
+   "store_link": "Time spent on opening prep, closing and stock counts is working time. Check that store schedules **include opening and closing prep**.",
+   "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+  }
+ }
+}
